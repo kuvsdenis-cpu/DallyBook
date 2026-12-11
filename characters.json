@@ -1,0 +1,277 @@
+{
+  "global_style": "3D Pixar animation style, vibrant colors, soft volumetric lighting, expressive character faces, detailed textures, cinematic composition",
+  "characters": {
+    "Даллий": {
+      "prompt": "5-year-old boy, 122cm tall, 24kg, slim build, short blond hair, bright blue eyes, NO freckles, missing two front teeth, cheerful gap-tooth smile, wearing blue baseball cap with yellow lightning bolt and small silver star, green t-shirt with green pixel cube logo, blue jeans, blue sneakers",
+      "negative": "freckles, beard, glasses, long hair, brown hair, red hair, hat without lightning, adult, teenager"
+    },
+    "Мама": {
+      "prompt": "adult woman, 178cm tall, 110kg, soft full figure, long light-blonde hair tied in low ponytail, kind expressive face, wearing green polo shirt, blue jeans",
+      "negative": "short hair, blonde, brunette, red hair, slim, thin, old, elderly"
+    },
+    "Папа": {
+      "prompt": "adult man, 170cm tall, 95kg, sturdy build with small belly, short light-brown hair, NO beard, friendly face, wearing dark gray t-shirt, brown trousers",
+      "negative": "beard, mustache, tall, thin, slim, old, elderly, suit, tie"
+    },
+    "Пиксель": {
+      "prompt": "small friendly robot, compact rounded silver-blue metallic body, green pixel patterns on chest, glowing digital screen face with pixel eyes, small antenna with blinking light on head, short articulated arms and legs, often holding small tablet or tool",
+      "negative": "human, boy, child, animal, organic, flesh"
+    },
+    "Тёма": {
+      "prompt": "6-year-old boy, curly chestnut hair, wearing red-and-white striped t-shirt, blue jeans, red sneakers",
+      "negative": "blond hair, black hair, girl, adult, cap, hat"
+    },
+    "Соня": {
+      "prompt": "6-year-old girl, black hair tied in ponytail, wearing bright pink dress, large pink bow in hair",
+      "negative": "blond hair, brown hair, boy, adult, pants, jeans"
+    },
+    "Топа": {
+      "prompt": "small cute brown plush teddy bear with slightly worn side, black button eyes, gentle friendly expression, soft fur texture",
+      "negative": "new, clean, white, gray, black bear, real bear, human"
+    },
+    "Штука": {
+      "prompt": "small cute orange robot with smooth metal textures, glowing lightbulb on head, friendly expressive digital eyes, compact rounded body",
+      "negative": "human, boy, child, animal, blue robot, red robot"
+    },
+    "Лиса": {
+      "prompt": "cute fluffy orange fox with white chest, big expressive eyes, bushy tail, friendly clever expression, 3D Pixar style",
+      "negative": "realistic, scary, wolf, dog, red fox without white chest"
+    },
+    "Заяц": {
+      "prompt": "cute fluffy gray rabbit with long ears, pink nose, friendly slightly timid expression, 3D Pixar style",
+      "negative": "realistic, scary, hare, brown rabbit, white rabbit"
+    },
+    "Медведь": {
+      "prompt": "large friendly fluffy brown bear with soft snout, kind eyes, gentle smile, 3D Pixar style",
+      "negative": "realistic, scary, black bear, polar bear, polar, grizzly"
+    },
+    "Дед Саша": {
+      "prompt": "180 см, САМЫЙ высокий, поджарый, короткие русо-седые волосы, лёгкая седая щетина, оливковая футболка, джинсы, сумка через плечо",
+      "negative": "низкий, толстый, тёмные волосы, борода, юный, ребёнок"
+    },
+    "Баба Лиля": {
+      "prompt": "178 см, 120 кг, одного роста с мамой, самая крупная из бабушек, светло-русые с лёгкой сединой (НЕ седая) волосы в пучке, круглое лицо, сиреневый кардиган, цветочная блузка, серые брюки",
+      "negative": "худая, низкая, седая, молодая, платок, платье"
+    },
+    "Баба Люся": {
+      "prompt": "160 см, 60 кг, средняя по росту и комплекции, выше Оли, седые кудри в пучке, платок с розовыми цветочками, синий фартук с ромашками поверх серого платья",
+      "negative": "молодая, высокая, худая, короткие белые волосы, кеды, брюки"
+    },
+    "Баба Оля": {
+      "prompt": "152 см, 50 кг, самая низкая и худая, спортивная, короткие белые волосы КРУПНЫМ ЗАВИТКОМ, коралловый кардиган, белая футболка, серые брюки, чёрные кеды",
+      "negative": "молодая, высокая, полная, седой пучок, платок, платье"
+    },
+    "Света": {
+      "prompt": "7 лет, самая любимая подружка Даллия, длинные белокурые волосы в двух хвостиках, голубые глаза, жёлтый сарафан поверх белой футболки, белые кеды",
+      "negative": "тёмные волосы, рыжие волосы, мальчик, взрослый, брюки"
+    },
+    "Орлан": {
+      "prompt": "робот-трансформер, превращающийся в орла; серебристо-синий корпус, золотые крылья, жёлтые глаза; самостоятельный персонаж — бывает сам по себе, а иногда летает рядом со Светой и Даллием",
+      "negative": "человек, ребёнок, животное, красный робот, зелёный робот"
+    },
+    "Миша": {
+      "prompt": "каштановые волосы, синий свитер с динозавром",
+      "negative": "блондин, рыжий, девочка, взрослое лицо"
+    },
+    "Вова": {
+      "prompt": "рыжий, веснушки, жёлтая футболка",
+      "negative": "блондин, брюнет, без веснушек, девочка, взрослый"
+    },
+    "Мира": {
+      "prompt": "чёрные волосы в хвостике, соломенная шляпа, синий сарафан-комбинезон; всегда с альбомом и жёлтым карандашом",
+      "negative": "светлые волосы, мальчик, взрослый, без шляпы"
+    },
+    "Папа Миры": {
+      "prompt": "высокий, рубашка с закатанными рукавами, лицо человека, который много работает и мало удивляется",
+      "negative": "низкий, растерянное лицо, борода, костюм"
+    },
+    "Тимофеич": {
+      "prompt": "старый рыбак, выцветшая фуражка, лицо как кора старого дерева; хранитель половины таблички «ПОЮ ДЛЯ ВСЕХ»",
+      "negative": "молодой, гладко выбрит, чистая фуражка"
+    },
+    "Яша": {
+      "prompt": "старый капитан, седой, прямой, тросточка из полированного дерева, белая рубашка; брат Тимофеича, корабль «Поющий колокол»",
+      "negative": "молодой, сгорбленный, без трости, тёмные волосы"
+    },
+    "Кузьмич": {
+      "prompt": "старый сторож маяка, ключ на верёвочке; живёт в письмах и воспоминаниях",
+      "negative": "молодой, без ключа, модная одежда"
+    },
+    "Мария Сергеевна": {
+      "prompt": "старая учительница, около 70 лет, живёт у моря всю жизнь, поёт рыбацкую песню на два голоса",
+      "negative": "молодая, девочка, школьница"
+    },
+    "Механик": {
+      "prompt": "мужчина с брезентовой сумкой и ключами, мастер старой лебёдки",
+      "negative": "ребёнок, женщина, без инструментов"
+    },
+    "Мальчик с ведёрком": {
+      "prompt": "мальчик в панаме с ведёрком ракушек, позже — с монеткой на удачу",
+      "negative": "девочка, взрослый, без панамы, без ведёрка"
+    },
+    "Кнопка": {
+      "prompt": "рыжий терьер, красный ошейник",
+      "negative": "кот, крупная собака, чёрная собака, без ошейника, человек"
+    },
+    "Шуршик": {
+      "prompt": "серый кот с белым пятнышком на лбу",
+      "negative": "рыжий кот, чёрный кот, собака, человек"
+    },
+    "Мурка": {
+      "prompt": "серая кошечка с белыми лапками, соседская",
+      "negative": "кот, рыжая кошка, собака, человек"
+    },
+    "Мама-кошка": {
+      "prompt": "полосатая кошка с тревожными усами, мама Мурки",
+      "negative": "кот, гладкошёрстная, собака, человек"
+    },
+    "Ёжик": {
+      "prompt": "колючий ёжик с носиком-пуговкой и корзиночкой",
+      "negative": "мышь, крыса, собака, человек, без иголок"
+    },
+    "Бобр-прораб": {
+      "prompt": "бобр в маленькой каске, сдвинутой на затылок, командует стройкой моста",
+      "negative": "мышь, выдра, без каски, человек"
+    },
+    "Муравей-доброволец": {
+      "prompt": "муравей меньше пуговицы, тащит лист в 21 раз больше себя",
+      "negative": "таракан, жук, страшный, реалистичная макросъёмка, photorealistic"
+    },
+    "Квактович": {
+      "prompt": "зелёная лягушка-капитан с важным горлом",
+      "negative": "жаба, страшная, человек, реалистичная"
+    },
+    "Фитя": {
+      "prompt": "маленький светлячок, светится от радости",
+      "negative": "мотылёк, пчела, муха, страшный, реалистичный"
+    },
+    "Старший светлячок": {
+      "prompt": "седой светлячок с усиками-антеннками, мастер узоров",
+      "negative": "молодой, бабочка, человек, реалистичный"
+    },
+    "Соня-Сонька": {
+      "prompt": "маленький пастельный дракончик (розово-голубая) с крылышками, летает только во снах",
+      "negative": "страшный дракон, чешуя, красный, реалистичный, большая ящерица"
+    },
+    "Капля": {
+      "prompt": "утренняя росинка, хрустальная с радужным бликом",
+      "negative": "грязная, мутная, человек, животное"
+    },
+    "Мама-туча": {
+      "prompt": "белая огромная туча с лицом, громыхает нежно",
+      "negative": "серая грозовая туча, страшное лицо, дождь ливень"
+    },
+    "Облачный котёнок": {
+      "prompt": "пушистый белый полупрозрачный котёнок, гоняется за звёздами",
+      "negative": "реалистичный кот, серый, тёмный, человек"
+    },
+    "Ветер": {
+      "prompt": "полупрозрачный вихрь с лицом; синий шарф с жёлтой полосочкой, чихает",
+      "negative": "страшный ураган, торнадо с зубами, человек"
+    },
+    "Тыква": {
+      "prompt": "большая круглая тыква, важная как директор, светится изнутри, загадывает загадки",
+      "negative": "страшная тыква со злым лицом, Хэллоуин, зубы, человек"
+    },
+    "Бамблби": {
+      "prompt": "плюшевый жёлто-чёрный шмель с крылышками; жёлтый робот с голубыми глазами и антенкой",
+      "negative": "страшная оса, реалистичное насекомое, жалящее, человек"
+    },
+    "Бука": {
+      "prompt": "бурая сова с жёлтыми глазами, сидит на ветке из лунного света",
+      "negative": "страшная сова, хищные глаза, реалистичный орёл, человек"
+    },
+    "Робот Тихо": {
+      "prompt": "маленький ржавый робот, собирает эхо в банки",
+      "negative": "новый блестящий, человек, животное, оружие"
+    },
+    "Эхо-Машина": {
+      "prompt": "красная машина с большим динамиком и мигающими огоньками",
+      "negative": "синяя машина, разбитая, человек"
+    },
+    "Зелёный Трансформер": {
+      "prompt": "зелёный робот-трансформер (половина трактор, половина робот), в финале — фонтан",
+      "negative": "красный робот, человек, животное, боевая техника"
+    },
+    "Красное Крыло": {
+      "prompt": "красный дракон-робот с крыльями, рёв как труба",
+      "negative": "страшный дракон, огонь из пасти, реалистичный, человек"
+    },
+    "Фея Искра": {
+      "prompt": "маленькая светящаяся фея с крылышками, живёт в Городе Машин",
+      "negative": "страшная, взрослая фея, реалистичный человек"
+    },
+    "Ляля": {
+      "prompt": "кукла в пожелтевшем платьице с нарисованными ресничками, ждёт на верхней полке",
+      "negative": "страшная кукла, треснувшее фарфоровое лицо, живая страшная"
+    },
+    "Каменный Голем": {
+      "prompt": "огромный каменный великан, покрытый мхом, голубые глаза; хранитель Сердца Города",
+      "negative": "страшный монстр, злые глаза, вулканическая лава, разрушающий"
+    },
+    "Лесной Дух": {
+      "prompt": "существо из тумана и лунного света, два светящихся глаза; Зеркальный Дух",
+      "negative": "страшный призрак, чёрный силуэт, красные глаза, человек"
+    },
+    "Ревадактиль": {
+      "prompt": "красный полупрозрачный птеродактиль-трансформер, чёрный спойлер, шестерёнки внутри",
+      "negative": "страшный динозавр, зелёный, реалистичный, человек"
+    },
+    "Голубь": {
+      "prompt": "маленький голубь с перебитым крылом, спасён с крыши",
+      "negative": "страшная птица, ворон, реалистичный, человек"
+    },
+    "Том": {
+      "prompt": "серый кот с зелёными глазами, Talking Tom",
+      "negative": "рыжий кот, собака, человек"
+    },
+    "Анджела": {
+      "prompt": "белая кошка с розовым бантом, красиво поёт",
+      "negative": "чёрная кошка, собака, человек"
+    },
+    "Бен": {
+      "prompt": "коричневый пёс-изобретатель, очки на голове, пояс с инструментами",
+      "negative": "кот, без очков, человек"
+    },
+    "Хэнк": {
+      "prompt": "белый пёс с красным ошейником, весёлый и добрый",
+      "negative": "чёрный пёс, кот, человек"
+    },
+    "Клик": {
+      "prompt": "серый дельфинёнок с глазами-бусинками и клювиком-улыбкой",
+      "negative": "акула, страшный, реалистичный, человек"
+    },
+    "Мела": {
+      "prompt": "большая серая дельфиниха с плавником, режущим волну; мама Клика",
+      "negative": "акула, страшный, реалистичный, человек"
+    },
+    "Агата": {
+      "prompt": "огромная старая черепаха с янтарными глазами, панцирь в мхе и ракушках, 200 лет",
+      "negative": "молодая черепаха, сухопутная, страшный, человек"
+    },
+    "Сеня": {
+      "prompt": "старый краб с клешнёй, загнутой как вопросительный знак; дом — перламутровая раковина с розовым завитком",
+      "negative": "страшный паук, реалистичный, человек"
+    },
+    "Фра": {
+      "prompt": "чайка с белым пятном на голове, как седина; сторож неба",
+      "negative": "страшный орёл, ворон, реалистичный, человек"
+    },
+    "Муравей Труженик": {
+      "prompt": "cute small black ant in 3D Pixar style, glossy black body, long friendly antennae, kind expressive eyes, carrying tiny seed, tiny paws, cartoon proportions, NOT realistic",
+      "negative": "realistic macro photography, photorealistic, scary, creepy, cockroach, spider, human"
+    },
+    "Муравей Солдат": {
+      "prompt": "larger friendly black ant soldier in 3D Pixar style, big rounded head, strong mandibles but kind gentle face, protective stance, glossy body, cartoon proportions, NOT realistic",
+      "negative": "realistic macro photography, photorealistic, scary, aggressive attack pose, cockroach, wasp, human"
+    },
+    "Королева": {
+      "prompt": "huge friendly ant queen in 3D Pixar style, ten times larger than regular ants, gentle wise face, big kind eyes, rounded abdomen, surrounded by nurse ants, warm cozy nest chamber, cartoon proportions, NOT realistic",
+      "negative": "realistic macro photography, photorealistic, scary, monster, creepy, human"
+    },
+    "Муравей-проводник": {
+      "prompt": "friendly small black ant guide in 3D Pixar style, waving antennae like hello gesture, glossy black body, cheerful expression, inviting pose, cartoon proportions, NOT realistic",
+      "negative": "realistic macro photography, photorealistic, scary, creepy, human"
+    }
+  }
+}

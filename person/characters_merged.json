@@ -1,0 +1,259 @@
+{
+  "global_style": "3D Pixar animation style, vibrant colors, soft volumetric lighting, expressive character faces, detailed textures of wood and metal, cinematic composition",
+  "01_Даллий": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. 5-year-old boy, 122cm tall, slim build, short blond hair, bright blue eyes, NO freckles, missing two front teeth, cheerful gap-tooth smile. Wearing blue baseball cap with yellow lightning bolt and small silver star, green t-shirt with green pixel cube logo, blue jeans, blue sneakers. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "freckles, beard, glasses, long hair, brown hair, red hair, hat without lightning, adult, teenager, photorealistic, realistic, photograph"
+  },
+  "02_Мама": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Adult woman, 178cm tall, 110kg, soft full figure, long light-blonde hair tied in low ponytail, kind expressive face. Wearing green polo shirt, blue jeans. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "short hair, brunette, red hair, slim, thin, old, elderly, photorealistic, realistic, photograph"
+  },
+  "03_Папа": {средняя полнота, мягкий округлый животик
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Man 172cm, compact sturdy build with a soft small belly (leaner, not heavy, not fat), short light-brown hair, clean-shaven face no beard, dark-gray t-shirt, brown trousers, standing on plain white background. Same man shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young, teen, heavy, overweight, obese, tall, thin, skinny, bony, big belly, fat, beard, mustache, different face between panels, three different people"
+  },
+  "04_Пиксель": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Robot Pixels — compact rounded silver-blue metallic body, green pixel patterns on chest, glowing screen-face with pixel eyes, small antenna with blinking light, short jointed arms and legs, holding a tablet in one panel, standing on plain white background. Same robot shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, boy, child, animal, organic, flesh, human face, skin, hair, beard, different body between panels, three different robots"
+  },
+  "05_Тёма": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Little boy about 6 years old, curly chestnut hair, red-and-white striped t-shirt, blue jeans, red sneakers, child face round cheeks, standing on plain white background. Same boy shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, aged face, mature face, sharp jawline, adult features, teenager, adult, man, woman, blond hair, black hair, straight hair, smooth hair, cap, hat, different face between panels, three different people"
+  },
+  "06_Соня": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. 6-year-old girl, black hair tied in ponytail. Wearing bright pink dress, large pink bow in hair. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "blond hair, brown hair, boy, adult, pants, jeans, photorealistic, realistic, photograph"
+  },
+  "07_Бабушка_Оля": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Elderly woman 152cm, 50kg, slim sporty build, short white hair styled in large curls, European facial features round friendly face kind eyes not narrow, slightly wrinkled hands, coral cardigan over white t-shirt, gray trousers, black sneakers, standing on plain white background. Same woman shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young, teen, heavy, overweight, Asian facial features, almond-shaped eyes, narrow eyes, different face between panels, three different people, gray hair bun, headscarf, dress"
+  },
+  "08_Бабушка_Люся": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Elderly woman, 160cm tall, 60kg, medium build, gray curly hair in bun. Wearing pink floral headscarf with daisies, blue apron with white daisies over gray dress. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, tall, thin, short white hair, sneakers, trousers, photorealistic, realistic, photograph"
+  },
+  "09_Дед_Саша": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Tall man 180cm, lean build, short gray-brown hair, light stubble, oval face, olive green t-shirt, blue jeans, sneakers, crossbody bag, standing on plain white background. Same man shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young, woman, heavy, overweight, Asian facial features, narrow eyes, different face between panels, three different people"
+  },
+  "10_Кот": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Cat character, full body, neutral pose, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, plain white background.",
+    "negative": "photorealistic, realistic, photograph, young, teen, heavy, overweight, different face between panels, three different people"
+  },
+  "11_Света": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. 7-year-old girl, long blonde hair in two pigtails, blue eyes, yellow sundress over white t-shirt, white sneakers, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young boy, man, adult, brunette hair, brown hair, red hair, different face between panels, three different people"
+  },
+  "12_Орлан": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Robot-transformer eagle Orlan, silver-blue metallic body, golden wings, yellow eyes, transforming design with visible mechanical joints and panels, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, animal, organic, different face between panels, three different characters"
+  },
+  "13_Миша": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Boy with chestnut brown hair, wearing blue sweater with dinosaur print, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young girl, woman, adult, blonde hair, black hair, red hair, different face between panels, three different people"
+  },
+  "14_Вова": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Boy with red hair and freckles, wearing yellow t-shirt and blue jeans, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young girl, woman, adult, blonde hair, brown hair, black hair, different face between panels, three different people"
+  },
+  "15_Баба_Лиля": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Elderly woman 178cm, plump full figure, round friendly face, light brown hair with slight gray streaks tied in a bun, wearing lilac cardigan over floral blouse and gray trousers, standing on plain white background. Same woman shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young, thin, skinny, Asian facial features, narrow eyes, different face between panels, three different characters, dark background, flat 2D style, headscarf, apron"
+  },
+  "16_Мальчик_с_ведёрком": {
+    "prompt": "3D Pixar animation style, bright cheerful colors, smooth rounded shapes, soft lighting, no thick outlines. Little human boy about 6 years old (a human child, NOT a cat, NOT an animal), with NO tail at all, no animal features, human face and human body, wearing a panama hat, simple white t-shirt and blue shorts, holding a small metal bucket full of seashells in one hand and a lucky coin in the other hand, cheerful smile, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, tail, animal tail, cat tail, any tail, fur, cat ears, whiskers, animal, cat, kitten, dog, bird, fish, girl, woman, adult, man, elderly, different person, different face between panels, three different characters, dark background, thick outlines, flat 2D drawing, no hat, hat not visible, no bucket, bucket not visible, no coin, no clothes, naked, without shirt"
+  },
+  "17_Бобр-прораб": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Beaver foreman, small construction helmet tilted back on head, holding blueprint or clipboard, work vest over shirt, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different animal, different face between panels, three different characters"
+  },
+  "18_Муравей-доброволец": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Tiny ant volunteer, smaller than a button, carrying a giant leaf 21 times bigger than himself, small volunteer armband, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different insect, different face between panels, three different characters"
+  },
+  "19_Квактович": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Green frog captain Kvaкtovich, important throat pouch, captain's uniform and cap, holding binoculars, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different animal, different face between panels, three different characters"
+  },
+  "20_Фитя": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Tiny glowing firefly Fitia, small round body with translucent wings, big expressive eyes full of joy, warm yellow-green glow from abdomen, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, animal, insect anatomy too detailed, different face between panels, three different characters, dark background, no glow, flat 2D style"
+  },
+  "21_Старший_светлячок": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Elderly firefly character, wise gentle face with wrinkles around eyes, large expressive eyes, translucent wings with visible veins, glowing abdomen emitting warm golden light, small glasses or monocle, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, young, child, different insect anatomy, different face between panels, three different characters, dark background, no glow, flat 2D style"
+  },
+  "22_Соня-Сонька": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Small pastel dragon character Sonya-Sonka, pastel gradient scales (peach-pink and light blue), big expressive eyes, small wings, long tail with tuft at end, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different animal, different creature, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "23_Капля": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Tiny water droplet character Kaplya, transparent body with refraction and highlights, big expressive eyes, small hands and feet, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different creature, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "24_Мама-туча": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Plump friendly cloud character Mom-cloud, wearing housewife apron, holding watering can or basin with raindrops falling from cloud edge, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different creature, different face between panels, three different characters, dark stormy background, flat 2D style"
+  },
+  "25_Облачный_котёнок": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Small fluffy cloud kitten made of white and light gray clouds, big expressive eyes, cloud-like tail, holding tiny rain cloud or umbrella, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different animal, different creature, different face between panels, three different characters, dark stormy background, flat 2D style"
+  },
+  "26_Ветер": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Wind character, swirling translucent body made of air currents and gusts, flowing scarf or cape that billows, mischievous playful expression, blowing wind, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, solid body, still air, flat 2D style, different face between panels, three different characters"
+  },
+  "27_Тыква": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Pumpkin character Tykva, round orange pumpkin body with carved friendly face, wearing straw hat, holding small gardening tool or basket, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different vegetable, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "28_Бамблби": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Yellow and black robot-transformer bee, compact friendly design with mechanical wings, blue expressive eyes, small antenna. Transforming panels visible, metallic texture. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "photorealistic, realistic, photograph, organic insect, real bee, human, different robot, photorealistic, realistic, photograph"
+  },
+  "29_Бука": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Brown owl with large yellow eyes, sitting on a branch made of moonlight. Soft feathers, wise gentle expression, nocturnal atmosphere. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "photorealistic, realistic, photograph, gremlin, goblin, monster, horns, fur, human, photorealistic, realistic, photograph"
+  },
+  "30_Робот_Тихо": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Robot Tihyo, small friendly robot, round body made of smooth matte white and light gray panels, big expressive eyes on screen-face, small antenna with glowing tip, holding small tool or book, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different robot, aggressive robot, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "31_Эхо-Машина": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Echo-Machine, vintage gramophone robot, round horn speaker for head, turntable body with vinyl record, mechanical arms with needle, brass and wood textures, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, modern electronics, different robot, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "32_Зелёный_Трансформер": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Green Monster Truck Transformer, massive green truck body with transforming panels and mechanical joints, huge oversized wheels with spikes, friendly robot face with headlights for eyes, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, organic creature, different vehicle, different robot, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "33_Красное_Крыло": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Red Wing character, small friendly bird with bright red feathers, round body, big expressive eyes, small beak, tiny aviator goggles, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different bird, different animal, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "34_Фея_Искра": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Tiny fairy girl Iskra, small round body with translucent shimmering wings, sparkling dress, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human adult, different creature, different fairy, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "35_Ляля": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Lyalya plush toy character, small round stuffed animal with pastel fur (peach and light blue), big expressive eyes, tiny paws, tiny bow on head, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different creature, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "36_Каменный_Голем": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Stone Golem character, massive figure made of stacked smooth stones and boulders, glowing cracks between stones like lava veins, friendly gentle face carved from stone, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, organic creature, different golem, mechanical parts, gears, metal armor, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "37_Лесной_Дух": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Forest Spirit, humanoid figure made of living wood and vines, bark skin texture, leafy hair and beard, glowing green eyes, staff made of twisted branch, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different creature, different spirit, mechanical parts, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "38_Ревадактиль": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. RevaDactyl transforming car-dragon from Screechers Wild, sporty racing vehicle body with sharp spikes and armor plates, transforming body panels with visible mechanical joints and hinges, dinosaur head with open mouth showing sharp teeth, large expressive headlight eyes, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, organic dinosaur anatomy, different vehicle, different robot, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "39_Голубь": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Pigeon character, small friendly pigeon with gray feathers, iridescent neck feathers, round body, big expressive eyes, small beak, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different bird, different animal, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "40_Том": {
+    "prompt": "3D Pixar animation style exactly matching Angela the white cat character, vibrant colors, soft volumetric lighting. Tom character, strongly anthropomorphic cat, stands upright on two legs like a person, full human-like body proportions (head, torso, arms, hands, legs, feet), gray smooth fur, large expressive eyes same size and shape as Angela's, same head shape and same facial proportions, small pink nose, wearing white t-shirt and blue shorts with tiny red collar with bell, standing upright on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, different animal, different art style, different proportions, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "41_Анджела": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Angela character, elegant white cat with long silky fur, big expressive blue eyes, pink bow on head, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different animal, different cat, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "42_Бен": {
+    "prompt": "3D Pixar animation style exactly matching Angela the white cat character, vibrant colors, soft volumetric lighting. Ben character, strongly anthropomorphic cat, stands upright on two legs like a person, full human-like body proportions (head, torso, arms, hands, legs, feet), bright ginger orange fur, large friendly eyes same size and shape as Angela's and Tom's, same head shape and same facial proportions, small pink nose, wearing light blue shirt and beige shorts with blue collar with small tag, standing upright on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, gray cat, black cat, brown cat, different animal, different art style, different proportions, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "43_Хэнк": {
+    "prompt": "3D Pixar animation style exactly matching Angela the white cat friends group art style, vibrant colors, soft volumetric lighting. Hank character, strongly anthropomorphic cat, stands upright on two legs like a person, full human-like body proportions (head, torso, arms, hands, legs, feet), dark-gray charcoal smooth fur, large expressive eyes same size and shape as the group's, same head shape and same facial proportions, small pink nose, wearing purple collar with small tag and casual clothes hoodie and pants, standing upright on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, orange cat, black cat, cream cat, different animal, different art style, different proportions, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "44_Клик": {
+    "prompt": "3D Pixar animation style exactly matching Angela the white cat friends group art style, vibrant colors, soft volumetric lighting. Klick character, strongly anthropomorphic cat, stands upright on two legs like a person, full human-like body proportions (head, torso, arms, hands, legs, feet), black smooth fur, large expressive eyes same size and shape as the group's, same head shape and same facial proportions, small pink nose, wearing small green tech collar with tiny blinking light and casual clothes dark hoodie and gray pants, standing upright on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, gray cat, orange cat, cream cat, different animal, different art style, different proportions, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "45_Мела": {
+    "prompt": "3D Pixar animation style exactly matching Angela the white cat friends group art style, vibrant colors, soft volumetric lighting. Mela character, strongly anthropomorphic cat, stands upright on two legs like a person, full human-like body proportions (head, torso, arms, hands, legs, feet), soft cream-white fur with light beige patches, large gentle eyes same size and shape as the group's, same head shape and same facial proportions, small pink nose, wearing pastel pink collar with small heart charm and casual clothes white blouse and lilac skirt, standing upright on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, gray cat, orange cat, black cat, different animal, different art style, different proportions, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "46_Агата": {
+    "prompt": "3D Pixar animation style exactly matching Angela the white cat friends group art style, vibrant colors, soft volumetric lighting. Agatha character, strongly anthropomorphic cat, stands upright on two legs like a person, full human-like body proportions (head, torso, arms, hands, legs, feet), elegant gray-blue fur with soft silver sheen, medium-length silky fur, large refined eyes same size and shape as the group's, same head shape and same facial proportions, small pink nose, wearing pearl necklace and casual clothes pale lavender blouse and dark gray skirt, standing upright on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, orange cat, black cat, cream cat, sandy cat, different animal, different art style, different proportions, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "47_Сеня": {
+    "prompt": "3D Pixar animation style exactly matching Angela the white cat friends group art style, vibrant colors, soft volumetric lighting. Senya character, strongly anthropomorphic cat, stands upright on two legs like a person, full human-like body proportions (head, torso, arms, hands, legs, feet), warm sandy-brown tabby fur with soft stripes, large warm amber eyes same size and shape as the group's, same head shape and same facial proportions, small pink nose, wearing brown leather collar with small round tag and casual clothes olive green shirt and dark brown trousers, clothes clearly visible on body, standing upright on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, orange cat, gray cat, black cat, cream cat, different animal, different art style, different proportions, different face between panels, three different characters, dark background, flat 2D style, no clothes, naked, without shirt, without trousers"
+  },
+  "48_Фра": {
+    "prompt": "3D Pixar animation style exactly matching Angela the white cat friends group art style, vibrant colors, soft volumetric lighting. Fra character, strongly anthropomorphic cat, stands upright on two legs like a person, full human-like body proportions (head, torso, arms, hands, legs, feet), soft ash-gray fur with faint bluish tint, large thoughtful eyes same size and shape as the group's, same head shape and same facial proportions, small pink nose, wearing dark charcoal collar with tiny silver bell and casual clothes deep teal sweater and charcoal gray trousers, clothes clearly visible on body, standing upright on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, orange cat, black cat, cream cat, sandy cat, different animal, different art style, different proportions, different face between panels, three different characters, dark background, flat 2D style, no clothes, naked, without sweater, without trousers"
+  },
+  "49_Шуршик": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Shurshik character — small round fluffy gray kitten-cat FULLY DRESSED in a small green jacket with two yellow buttons and a tiny red backpack on back, distinct clear white spot on forehead exactly between eyes, big round expressive eyes, tiny pink nose, small ears, short fluffy tail, all four paws visible, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, dog, different animal, different cat, white cat, black cat, orange cat, tabby stripes, no jacket, no clothes, naked, without jacket, jacket not visible, backpack not visible, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "50_Мурка": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Murka character — small gray female kitten-cat with white paws (all four paws white), gray body, white chest and white muzzle markings, big round expressive eyes, tiny pink nose, small ears, fluffy tail, little pink collar with a bell, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, dog, different animal, different cat, white cat, black cat, orange cat, tabby stripes overall, no white paws, collar not visible, different face between panels, three different characters, dark background, flat 2D style"
+  },
+  "51_Мама-кошка": {
+    "prompt": "3D Pixar animation style matching the 'Three Cats' (Tri Kota) cartoon art style exactly, bright cheerful colors, smooth rounded shapes, soft lighting, no thick outlines. Mama-cat character like the mom from Tri Kota cartoon: anthropomorphic mother cat walking upright on two legs, human-like proportions (big head, small body, short arms and legs), orange-red fur with darker orange stripes, large kind eyes, small pink nose, long gentle whiskers, small ears, wearing a simple light-pink house dress with a white apron, holding a wooden spoon, warm friendly motherly smile, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, ordinary four-legged animal cat, kitten, baby cat, small kitten body, gray cat, black cat, white cat, different animal, different art style, different proportions, different face between panels, three different characters, dark background, thick outlines, flat 2D drawing, no clothes, naked, without apron"
+  },
+  "52_Ёжик": {
+    "prompt": "3D Pixar animation style matching the 'Three Cats' (Tri Kota) cartoon art style, bright cheerful colors, smooth rounded shapes, soft lighting, no thick outlines. Hedgehog character — small cute hedgehog with round spiny back covered in soft brown-cream spines, little round face with button nose (small black round nose like a button), big expressive eyes, tiny paws, carrying a small wicker basket with tiny mushrooms in front paws, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, human, different animal, different hedgehog, realistic hedgehog anatomy, long snout, different face between panels, three different characters, dark background, thick outlines, flat 2D drawing, no basket, basket not visible, different clothes"
+  },
+  "53_Механик": {
+    "prompt": "3D Pixar animation style matching the 'Three Cats' (Tri Kota) cartoon art style, bright cheerful colors, smooth rounded shapes, soft lighting, no thick outlines. Mechanic character — friendly adult man, master of the old winch, wearing worn canvas tool bag over shoulder full of wrenches and keys, simple work shirt with rolled sleeves and work trousers, kind weathered face, short gray hair, small friendly smile, holding a wrench in one hand, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, elderly old man, frail, woman, girl, child, different person, different art style, four-legged animal, different face between panels, three different characters, dark background, thick outlines, flat 2D drawing, no tool bag, no clothes, naked, without shirt"
+  },
+  "54_Тимофеич": {
+    "prompt": "3D Pixar animation style matching the 'Three Cats' (Tri Kota) cartoon art style, bright cheerful colors, smooth rounded shapes, soft lighting, no thick outlines. Old fisherman character — friendly weathered man with face like old tree bark, wearing faded captain cap pushed back on head, simple worn fisherman shirt and waders, holding half of a wooden sign board with carved inscription 'ПОЮ ДЛЯ ВСЕХ' in both hands, kind tired eyes, short wind-tousled gray hair, small gentle smile, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young, boy, child, woman, girl, different person, different art style, four-legged animal, clean smooth face without wrinkles, different face between panels, three different characters, dark background, thick outlines, flat 2D drawing, no cap, cap not visible, no sign board, sign not visible, no clothes, naked, without shirt"
+  },
+  "55_Мира": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Girl with black hair tied in ponytail, wearing straw hat and blue overall dress, holding sketchbook and yellow pencil, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young boy, man, adult, blonde hair, brown hair, red hair, different face between panels, three different people"
+  },
+  "56_Папа_Миры": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Tall adult man, high forehead, tired eyes, neutral expression, wearing light-colored button-up shirt with rolled-up sleeves and dark trousers, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young, woman, girl, child, different person, different face between panels, three different people, beard, mustache, suit, tie"
+  },
+  "57_Яша": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Old captain Yasha, gray-haired, straight posture, holding polished wooden walking stick, wearing white shirt, standing on plain white background. Same character shown three times side by side: front view, three-quarter view, profile view, same face and same body in all three, full body, soft even lighting.",
+    "negative": "photorealistic, realistic, photograph, young, woman, girl, child, different person, different face between panels, three different people, beard, mustache, bent posture, casual clothes"
+  },
+  "58_Топа": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Small cute brown plush teddy bear with slightly worn side, black button eyes, gentle friendly expression, soft fur texture. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "new, clean, white, gray, black bear, real bear, human, photorealistic, realistic, photograph"
+  },
+  "59_Штука": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Small cute orange robot with smooth metal textures, glowing lightbulb on head, friendly expressive digital eyes, compact rounded body. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, boy, child, animal, blue robot, red robot, photorealistic, realistic, photograph"
+  },
+  "60_Кнопка": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Ginger terrier dog, small fluffy coat, bright intelligent eyes, wearing red collar. Friendly loyal expression, standing on four paws. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "cat, human, puppy, different breed, no collar, photorealistic, realistic, photograph"
+  },
+  "61_Тобот_Дельта": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. Red and white transforming robot car, sleek aerodynamic body, expressive headlight eyes, mechanical joints and panels visible. Sporty heroic stance. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "organic creature, human, different vehicle, photorealistic, realistic, photograph"
+  },
+  "62_Минифиг_Плюх": {
+    "prompt": "3D Pixar animation style, vibrant colors, soft volumetric lighting. LEGO-style minifigure character, blocky plastic body, cylindrical head with printed smiling face, stubby hands. Wearing colorful casual clothes, playful mischievous expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic human, organic skin, different toy style, photorealistic, realistic, photograph"
+  },
+  "63_Лиса": {
+    "prompt": "3D Pixar animation style, soft fur texture. Cute fluffy orange fox with white chest, big expressive eyes, bushy tail, friendly clever expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic, scary, wolf, dog, red fox without white chest, photorealistic, realistic, photograph"
+  },
+  "64_Заяц": {
+    "prompt": "3D Pixar animation style, soft fur texture. Cute fluffy gray rabbit with long ears, pink nose, friendly slightly timid expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic, scary, dog, wolf, human, different animal, photorealistic, realistic, photograph"
+  }
+}

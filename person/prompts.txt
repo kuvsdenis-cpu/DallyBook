@@ -1,0 +1,792 @@
+Персонажи из JSON, которых НЕТ в списке файлов вообще:
+Бабушка Нина
+Дед Егор
+Дед
+Баба
+Топа
+Штука
+Кнопка
+Минифиг Плюх
+Лиса
+Заяц
+Медведь
+Тобот Дельта
+Кузьмич
+Мария Сергеевна
+
+
+
+
+{
+  "global_style": "3D Pixar animation style, vibrant colors, soft volumetric lighting, expressive character faces, detailed textures of wood and metal, cinematic composition",
+
+  "Бабушка Нина": {
+    "prompt": "Elderly woman, 165cm tall, medium build, short gray hair in a neat bob, kind wrinkled face with warm brown eyes. Wearing a beige knitted cardigan over a floral blouse, dark skirt, and comfortable flat shoes. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, teen, heavy, overweight, Asian facial features, narrow eyes, photorealistic, realistic, photograph"
+  },
+
+  "Дед Егор": {
+    "prompt": "Elderly man, 175cm tall, lean weathered build, short white hair, thick mustache, deep wrinkles on forehead. Wearing a navy blue sailor sweater with white stripes, dark trousers, and old leather boots. Holding a wooden pipe. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, woman, heavy, overweight, Asian facial features, narrow eyes, photorealistic, realistic, photograph"
+  },
+
+  "Дед": {
+    "prompt": "Elderly man, 168cm tall, slightly hunched posture, bald head with white hair on sides, round friendly face, rosy cheeks. Wearing a plaid shirt under suspenders, loose trousers, and worn slippers. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, woman, heavy, overweight, Asian facial features, narrow eyes, photorealistic, realistic, photograph"
+  },
+
+  "Баба": {
+    "prompt": "Elderly woman, 155cm tall, plump soft build, white hair tied in a small bun under a checkered headscarf, gentle smiling face. Wearing a traditional patterned dress with an apron, wool socks, and house shoes. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, thin, skinny, Asian facial features, narrow eyes, photorealistic, realistic, photograph"
+  },
+
+  "Коржик": {
+    "prompt": "Small cute ginger cat with fluffy fur, big green eyes, tiny pink nose, and a cheerful expression. Wearing a little red bandana around neck. Standing on four paws. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, dog, different animal, different cat, white cat, black cat, photorealistic, realistic, photograph"
+  },
+
+  "Компот": {
+    "prompt": "Small chubby gray kitten with round face, big blue eyes, and a sleepy happy expression. Soft striped fur pattern. Standing on four paws. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, dog, different animal, different cat, orange cat, black cat, photorealistic, realistic, photograph"
+  },
+
+  "Карамелька": {
+    "prompt": "Tiny calico kitten with patches of orange, black, and white fur, big amber eyes, and a playful mischievous expression. Small pink collar with a bell. Standing on four paws. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, dog, different animal, different cat, solid color cat, photorealistic, realistic, photograph"
+  },
+
+  "Соник": {
+    "prompt": "Blue hedgehog character with spiky quills, large emerald green eyes, peach-colored muzzle and belly, wearing red sneakers with white straps and gold buckles, white gloves. Energetic heroic pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic hedgehog, human, different animal, no shoes, no gloves, photorealistic, realistic, photograph"
+  },
+
+  "Эггман": {
+    "prompt": "Round bald man with enormous mustache, pale skin, wearing red jacket with yellow epaulets, black pants with red cuffs, white gloves, and large round glasses with blue lenses. Villainous confident pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, thin, no mustache, no glasses, photorealistic, realistic, photograph"
+  },
+
+  "Маршалл": {
+    "prompt": "Dalmatian puppy dog with black spots on white fur, floppy ears, big brown eyes, and a clumsy happy smile. Wearing a red firefighter helmet and matching red vest with yellow reflective stripes. Standing on four paws. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, cat, different dog breed, no helmet, no vest, photorealistic, realistic, photograph"
+  },
+
+  "Оптимус": {
+    "prompt": "Tall robot transformer with red and blue metallic armor plates, silver face with blue glowing eyes, chest window showing mechanical details, truck cab shoulders, large wheels on legs. Heroic noble stance. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "organic creature, human, different robot, no wheels, photorealistic, realistic, photograph"
+  },
+
+  "Человек-паук": {
+    "prompt": "Superhero in full red and blue suit with black web pattern, large white eye lenses on mask, spider emblem on chest and back. Dynamic crouching pose ready to jump. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "no mask, casual clothes, different superhero, photorealistic, realistic, photograph"
+  },
+
+  "Минифиг": {
+    "prompt": "LEGO-style minifigure character, blocky plastic body, cylindrical head with printed determined face, stubby hands. Wearing generic blue torso with star print and black legs. Playful adventurous pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic human, organic skin, different toy style, photorealistic, realistic, photograph"
+  },
+
+  "Миньоны": {
+    "prompt": "Small yellow pill-shaped creature with smooth rubbery skin, wearing blue denim overalls with Gru logo, black gloves, black boots, and silver goggles with one or two eyes. Mischievous playful pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, different creature, no overalls, no goggles, photorealistic, realistic, photograph"
+  },
+
+  "Молния Маккуин": {
+    "prompt": "Red race car with sleek aerodynamic body, Rust-eze logo on hood, number 95 in yellow circle on doors, big expressive windshield eyes, Lightning Bolt decals on sides. Sporty confident stance. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "organic creature, human, different vehicle, no eyes, photorealistic, realistic, photograph"
+  },
+
+  "Мэтр": {
+    "prompt": "Old rusty tow truck with faded brown-green paint, missing front teeth in grille smile, big round headlights for eyes, rusted hook on back, patched tires. Friendly goofy expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "new shiny car, human, different vehicle, no teeth, photorealistic, realistic, photograph"
+  },
+
+  "По": {
+    "prompt": "Giant panda bear with black and white fur, round belly, big expressive brown eyes, wearing brown shorts with rope belt. Martial arts ready stance with peaceful wise expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic panda, human, different animal, no shorts, photorealistic, realistic, photograph"
+  },
+
+  "Шифу": {
+    "prompt": "Small red panda with reddish-brown fur, white face markings, long bushy tail, wearing traditional Chinese martial arts robe in cream color with sash. Wise stern master expression holding staff. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "giant panda, human, different animal, no robe, photorealistic, realistic, photograph"
+  },
+
+  "Акула": {
+    "prompt": "Friendly cartoon shark with smooth gray-blue skin, white belly, big round expressive eyes, wide toothy grin showing triangular teeth, dorsal fin on back. Swimming pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "scary realistic shark, human, different fish, no teeth, photorealistic, realistic, photograph"
+  },
+
+  "Мишка": {
+    "prompt": "Classic brown teddy bear plush toy with soft fuzzy texture, black button eyes, stitched nose and mouth, slightly worn appearance from love. Sitting pose with arms open for hug. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "real bear, human, new clean toy, photorealistic, realistic, photograph"
+  },
+
+  "Огонёк": {
+    "prompt": "Small glowing night light character shaped like a warm yellow-orange flame inside a translucent glass dome base. Soft radiating light effect, cute smiling face on the flame. Floating gently. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "dark, no glow, realistic fire, human, photorealistic, realistic, photograph"
+  },
+
+  "Топтыга": {
+    "prompt": "Large fluffy brown bear with soft rounded features, kind gentle eyes, small black nose, standing upright on hind legs. Wearing a simple cloth vest. Warm grandfatherly expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "scary realistic bear, human, different animal, photorealistic, realistic, photograph"
+  },
+
+  "Клякса": {
+    "prompt": "Small mischievous ink blob character with glossy black surface, big white expressive eyes, tiny stick arms and legs, splatter shape. Playful naughty expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, realistic ink, different creature, photorealistic, realistic, photograph"
+  },
+
+  "Кропа": {
+    "prompt": "Green crocodile character with textured scaly skin, big round friendly eyes, wide toothy grin, short stubby tail. Wearing a tiny yellow raincoat. Cheerful helpful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "scary realistic crocodile, human, different reptile, no coat, photorealistic, realistic, photograph"
+  },
+
+  "Тётя Вера": {
+    "prompt": "Middle-aged woman dentist, 160cm tall, neat brown hair in bun, wearing white medical coat over blue scrubs, stethoscope around neck, kind professional smile. Holding dental mirror. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, elderly, messy hair, no coat, photorealistic, realistic, photograph"
+  },
+
+  "Пушок": {
+    "prompt": "Fluffy white sock character with embroidered eyes and mouth, slightly stretched fabric texture, colorful heel and toe accents. Lonely but hopeful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, realistic sock, different clothing item, photorealistic, realistic, photograph"
+  },
+
+  "Топоток": {
+    "prompt": "Worn brown leather boot character with laces tied loosely, scuffed toe, embroidered eyes on the side, sole acting as feet. Tired but loyal expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, new shiny boot, different shoe, photorealistic, realistic, photograph"
+  },
+
+  "Пыхтя": {
+    "prompt": "Small round steam engine character with shiny black metal body, brass fittings, red wheels, chimney puffing white smoke, big friendly headlight eyes. Chugging motion pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "modern train, human, different vehicle, no smoke, photorealistic, realistic, photograph"
+  },
+
+  "Стёпка": {
+    "prompt": "Brown rabbit with long ears, soft fur texture, big pink-lined ears inside, white cotton tail, wearing running shoes. Determined focused expression mid-stride. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "turtle, human, different animal, no shoes, photorealistic, realistic, photograph"
+  },
+
+  "Тиха": {
+    "prompt": "Green turtle with smooth shell pattern, wrinkled wise face, slow gentle smile, wearing tiny racing goggles on forehead. Calm steady expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rabbit, human, different reptile, no goggles, photorealistic, realistic, photograph"
+  },
+
+  "Гром": {
+    "prompt": "Massive green monster truck transformer with oversized spiked wheels, transforming panels visible, friendly robot face with headlight eyes, exhaust pipes on shoulders. Powerful protective stance. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "small car, human, different vehicle, no wheels, photorealistic, realistic, photograph"
+  },
+
+  "Крошка": {
+    "prompt": "Tiny mouse character with soft gray fur, large round ears, long thin tail, big curious eyes, wearing a thimble as hat. Brave adventurous expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rat, human, different rodent, no hat, photorealistic, realistic, photograph"
+  },
+
+  "Собака Барс": {
+    "prompt": "Strong German Shepherd dog with tan and black fur, alert pointed ears, intelligent brown eyes, wearing a police badge on collar. Loyal guard stance. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "cat, human, different dog breed, no badge, photorealistic, realistic, photograph"
+  },
+
+  "Паучок": {
+    "prompt": "Small cute spider with round black body, eight thin legs, big friendly eyes, wearing a tiny red cape. Helpful weaving pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "scary realistic spider, human, different insect, no cape, photorealistic, realistic, photograph"
+  },
+
+  "Мячик Прыг": {
+    "prompt": "Bouncy red rubber ball character with painted smiley face, white highlight reflection, slightly compressed bottom showing elasticity. Mid-bounce action pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "flat ball, human, different toy, no face, photorealistic, realistic, photograph"
+  },
+
+  "Старый Зонтик": {
+    "prompt": "Vintage black umbrella character with curved wooden handle, slightly bent ribs, fabric canopy acting as head with embroidered eyes. Melancholy but dignified expression. Closed position. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "new umbrella, human, different object, open umbrella, photorealistic, realistic, photograph"
+  },
+
+  "Ключик": {
+    "prompt": "Antique brass key character with ornate bow acting as head, engraved eyes, long shaft body, bit at bottom. Mysterious knowing expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "modern key, human, different tool, photorealistic, realistic, photograph"
+  },
+
+  "Варежка": {
+    "prompt": "Knitted wool mitten character in bright blue color with white snowflake pattern, thumb sticking out like arm, embroidered face on palm area. Cozy warm expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "glove, human, different clothing, photorealistic, realistic, photograph"
+  },
+
+  "Солдатик": {
+    "prompt": "Classic tin toy soldier with painted uniform in red and gold, tall shako hat, rifle held at attention, stiff metallic posture. Brave loyal expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "real soldier, human, different toy, photorealistic, realistic, photograph"
+  },
+
+  "Хранительница Аграфена": {
+    "prompt": "Elderly librarian woman, 158cm tall, thin frail build, gray hair in tight bun, round wire glasses, wearing vintage high-collared lace dress in dusty rose color, shawl over shoulders. Holding ancient book, wise secretive expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, modern clothes, no glasses, photorealistic, realistic, photograph"
+  },
+
+  "Слова-птицы": {
+    "prompt": "Magical bird characters made of swirling ink and paper fragments, translucent wings with written text patterns, glowing golden beaks, ethereal floating pose. Mystical wise expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic bird, human, solid feathers, photorealistic, realistic, photograph"
+  },
+
+  "Немота": {
+    "prompt": "Shadowy silhouette character with smooth dark edges, no facial features except two faint glowing white dots for eyes, flowing cloak-like form. Silent mysterious presence. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "bright, detailed face, human, photorealistic, realistic, photograph"
+  },
+
+  "Режиссёр Теней": {
+    "prompt": "Mysterious figure in long black coat and wide-brimmed hat, face hidden in shadow except for glowing monocle, holding puppet strings, theatrical dramatic pose. Enigmatic controlling expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "bright face, human child, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Тень Мити": {
+    "prompt": "Playful shadow character detached from owner, smooth dark silhouette with exaggerated movements, white outline glow, mischievous dancing pose. Independent lively expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "solid person, bright, human, photorealistic, realistic, photograph"
+  },
+
+  "Сторож Прохор": {
+    "prompt": "Old security guard man, stooped posture, wearing faded gray uniform with peaked cap, lantern in hand, wrinkled tired face with kind eyes. Vigilant weary expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, straight posture, modern uniform, photorealistic, realistic, photograph"
+  },
+
+  "Бабушка Ася": {
+    "prompt": "Very old grandmother, 148cm tall, tiny fragile build, white hair under lace cap, deeply lined face with sparkling eyes, wearing floral tea dress and knitted vest. Fragile but spirited expression leaning on cane. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, strong, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Хранитель Звёзд": {
+    "prompt": "Celestial being with flowing robes made of night sky fabric dotted with stars, glowing silver hair, luminous skin, holding staff topped with shining star. Ethereal majestic pose. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "earthly clothes, human, dull colors, photorealistic, realistic, photograph"
+  },
+
+  "Звёздочка Первинка": {
+    "prompt": "Tiny newborn star character with radiant golden light, five-pointed shape with cute face, sparkling aura, floating gently. Innocent wondering expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "big star, dark, human, photorealistic, realistic, photograph"
+  },
+
+  "Часовщик Матвей": {
+    "prompt": "Elderly craftsman with magnifying loupe on eye, white apron over vest, pockets full of tiny tools, careful precise hands holding gear mechanism. Focused meticulous expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, messy, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Тик-Так": {
+    "prompt": "Living pocket watch character with brass casing, Roman numeral face acting as eyes, ticking hands for arms, chain loop. Anxious hurried expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "modern clock, human, different timepiece, photorealistic, realistic, photograph"
+  },
+
+  "Кузьмич": {
+    "prompt": "Ancient lighthouse keeper ghost, semi-transparent blue-gray figure, wearing oilskin coat and sou'wester hat, holding rusty key, sad lonely expression drifting. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "solid person, bright, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Мария Сергеевна": {
+    "prompt": "Retired teacher woman, 70 years old, elegant silver hair styled neatly, wearing pearl earrings, tweed jacket over blouse, holding sheet music. Dignified musical expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "young, casual clothes, no jewelry, photorealistic, realistic, photograph"
+  },
+
+  "Мышка": {
+    "prompt": "Small gray field mouse with soft fur, large round ears, long thin tail, pink nose, wearing tiny vest. Curious timid expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rat, human, different rodent, photorealistic, realistic, photograph"
+  },
+
+  "Лягушка": {
+    "prompt": "Green frog with smooth moist skin, big bulging eyes, wide mouth, sitting pose. Friendly surprised expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "toad, human, different amphibian, photorealistic, realistic, photograph"
+  },
+
+  "Волк": {
+    "prompt": "Gray wolf with thick fur, pointed ears, sharp but not scary teeth, amber eyes, bushy tail. Cunning but not evil expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "dog, human, scary realistic wolf, photorealistic, realistic, photograph"
+  },
+
+  "Колобок": {
+    "prompt": "Round golden baked bread roll character with smooth crust texture, rosy cheeks, simple dot eyes and smile, no limbs. Rolling happy expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "human, realistic bread, limbs, photorealistic, realistic, photograph"
+  },
+
+  "Маша": {
+    "prompt": "Little girl with blonde braids, wearing red dress with white apron, blue eyes, rosy cheeks, holding basket. Innocent curious expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "adult, different hairstyle, different dress, photorealistic, realistic, photograph"
+  },
+
+  "Иванушка": {
+    "prompt": "Young boy in traditional Russian shirt with embroidery, linen trousers, bast shoes, tousled brown hair, blue eyes. Naive trusting expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "adult, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Печка": {
+    "prompt": "Traditional Russian stove character with white tiled surface, arched opening acting as mouth with glowing embers inside, painted floral patterns, brick texture. Warm welcoming expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "modern oven, human, cold stove, photorealistic, realistic, photograph"
+  },
+
+  "Яблоня": {
+    "prompt": "Anthropomorphic apple tree with gnarled brown trunk forming body, leafy green canopy as hair, branches as arms, red apples hanging, kind maternal face carved in bark. Giving nurturing expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic tree, human, no fruit, photorealistic, realistic, photograph"
+  },
+
+  "Речка": {
+    "prompt": "Flowing water spirit character with translucent blue body, wavy hair made of currents, pebbles and fish visible inside, gentle fluid form. Calm guiding expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "solid water, human, polluted, photorealistic, realistic, photograph"
+  },
+
+  "Журавль": {
+    "prompt": "White crane with long neck, black wing tips, red crown patch, long legs, elegant posture. Proud graceful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "duck, human, different bird, photorealistic, realistic, photograph"
+  },
+
+  "Курочка Ряба": {
+    "prompt": "Speckled hen with brown and white feathers, red comb and wattle, round body, kind motherly eyes. Protective caring expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rooster, human, different bird, photorealistic, realistic, photograph"
+  },
+
+  "Коза": {
+    "prompt": "White goat with small horns, beard, rectangular pupils, wearing floral scarf. Stubborn but loving expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "sheep, human, different animal, photorealistic, realistic, photograph"
+  },
+
+  "Козлята": {
+    "prompt": "Three tiny white baby goats with small horns, big innocent eyes, playful bouncing pose together. Curious trusting expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "adult goat, human, different animal, photorealistic, realistic, photograph"
+  },
+
+  "Сивка-Бурка": {
+    "prompt": "Magical horse with shimmering silver-brown coat, flowing mane and tail, golden horseshoes, intelligent eyes, wings folded on sides. Noble loyal expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "regular horse, human, no wings, photorealistic, realistic, photograph"
+  },
+
+  "Царевна": {
+    "prompt": "Beautiful princess in elaborate golden kokoshnik headdress, rich brocade dress with pearls, long braided hair, delicate features. Graceful sad expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "modern clothes, plain hair, human commoner, photorealistic, realistic, photograph"
+  },
+
+  "Морозко": {
+    "prompt": "Winter spirit elder with long white beard and hair, icy blue robes with frost patterns, crystal staff, glowing pale eyes. Stern but fair expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "Santa Claus, human, warm clothes, photorealistic, realistic, photograph"
+  },
+
+  "Падчерица": {
+    "prompt": "Young girl in worn patched dress, simple kerchief, tired but kind face, carrying bundle. Resilient gentle expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rich clothes, happy, adult, photorealistic, realistic, photograph"
+  },
+
+  "Мачеха": {
+    "prompt": "Sharp-faced woman in expensive dark dress, stern expression, thin lips, elaborate hairstyle, jeweled pins. Cruel calculating expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "kind face, poor clothes, young, photorealistic, realistic, photograph"
+  },
+
+  "Емеля": {
+    "prompt": "Lazy young man lying on stove bench, wearing simple peasant shirt and pants, messy hair, content lazy smile. Relaxed unbothered expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "active pose, fancy clothes, adult old, photorealistic, realistic, photograph"
+  },
+
+  "Щука": {
+    "prompt": "Large pike fish with green spotted scales, sharp teeth, long body, intelligent eyes, speaking mouth. Magical wise expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "small fish, human, different species, photorealistic, realistic, photograph"
+  },
+
+  "Царь": {
+    "prompt": "Regal king in purple velvet robe with ermine trim, golden crown with jewels, scepter in hand, thick beard, authoritative face. Commanding proud expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "common clothes, no crown, young, photorealistic, realistic, photograph"
+  },
+
+  "Царица": {
+    "prompt": "Royal queen in crimson gown with gold embroidery, tall crown, pearl necklace, fan in hand, beautiful severe face. Imperious elegant expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "plain clothes, no crown, young, photorealistic, realistic, photograph"
+  },
+
+  "Иван-царевич": {
+    "prompt": "Young prince in blue caftan with gold trim, fur hat, sword at belt, handsome brave face, determined eyes. Heroic noble expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "old, peasant clothes, no sword, photorealistic, realistic, photograph"
+  },
+
+  "Василиса": {
+    "prompt": "Wise maiden in blue sarafan dress, golden braid crown, holding glowing skull lantern, intelligent calm face. Magical serene expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "princess crown, modern clothes, scared, photorealistic, realistic, photograph"
+  },
+
+  "Илья Муромец": {
+    "prompt": "Massive bogatyr warrior in chainmail armor, fur cloak, helmet with nose guard, huge sword, thick beard, powerful build. Immovable strong expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "small, no armor, young, photorealistic, realistic, photograph"
+  },
+
+  "Соловей-разбойник": {
+    "prompt": "Bandit sitting in tree nest, wearing ragged clothes, whistle in mouth, wild hair, menacing grin. Threatening whistling expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "clean clothes, nice face, human normal, photorealistic, realistic, photograph"
+  },
+
+  "Князь Владимир": {
+    "prompt": "Noble prince in red royal garments, fur-trimmed cape, golden circlet, well-groomed beard, hosting feast table. Generous welcoming expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "poor clothes, no crown, young, photorealistic, realistic, photograph"
+  },
+
+  "Марьюшка": {
+    "prompt": "Brave village girl in simple linen dress, red headscarf, determined face, holding feather. Courageous loving expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "princess clothes, scared, adult old, photorealistic, realistic, photograph"
+  },
+
+  "Финист": {
+    "prompt": "Handsome falcon prince with golden feathers, human face emerging from bird form, bright eyes, regal posture. Majestic transformed expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "regular bird, ugly, human only, photorealistic, realistic, photograph"
+  },
+
+  "Баба-Яга": {
+    "prompt": "Witch with hooked nose, wild gray hair, warty chin, wearing rags and shawl, riding mortar with pestle, broom in hand. Cackling mischievous expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "beautiful, young, clean clothes, photorealistic, realistic, photograph"
+  },
+
+  "Солдат": {
+    "prompt": "Weary soldier in worn military uniform, backpack, rifle, tired but honest face, stubble. Resourceful clever expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "officer, clean uniform, young, photorealistic, realistic, photograph"
+  },
+
+  "Старуха": {
+    "prompt": "Greedy old woman in tattered shawl, sharp nose, greedy eyes, clutching purse tightly. Dissatisfied envious expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "kind face, rich clothes, young, photorealistic, realistic, photograph"
+  },
+
+  "Серый Волк": {
+    "prompt": "Noble gray wolf with silver-tipped fur, intelligent amber eyes, strong build, helping posture. Loyal wise expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "evil wolf, human, different animal, photorealistic, realistic, photograph"
+  },
+
+  "Жар-птица": {
+    "prompt": "Magnificent bird with glowing golden-red plumage, trailing fiery tail feathers, radiant light aura, elegant flight pose. Magical breathtaking expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "dull bird, human, no glow, photorealistic, realistic, photograph"
+  },
+
+  "Елена Прекрасная": {
+    "prompt": "Stunning beauty in flowing silk gown, long golden hair, radiant face, gentle smile, ethereal glow. Perfect enchanting expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "plain face, dark hair, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Алёнушка": {
+    "prompt": "Sad sister in blue dress, red kerchief, tearful eyes, looking into distance. Worried loving expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "happy, adult, different dress, photorealistic, realistic, photograph"
+  },
+
+  "Ведьма": {
+    "prompt": "Dark witch in black pointed hat, hooked nose, greenish skin, wart, holding spell book. Evil scheming expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "nice face, bright clothes, young, photorealistic, realistic, photograph"
+  },
+
+  "Купец": {
+    "prompt": "Merchant in rich fur-trimmed coat, velvet hat, beard, holding ledger and coins. Shrewd business expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "poor clothes, young, no beard, photorealistic, realistic, photograph"
+  },
+
+  "Змей Горыныч": {
+    "prompt": "Three-headed green dragon with scaly skin, bat wings, clawed feet, each head has different expression, fire breath. Terrifying mythical expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "one head, human, small dragon, photorealistic, realistic, photograph"
+  },
+
+  "Гроза": {
+    "prompt": "Storm cloud character with dark purple-gray body, lightning bolts crackling inside, angry flashing eyes, rain pouring. Furious powerful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "sunny cloud, human, calm, photorealistic, realistic, photograph"
+  },
+
+  "Дрёма": {
+    "prompt": "Sleep spirit character with soft lavender misty body, closed eyes, floating sand particles, gentle drowsy smile. Peaceful soothing expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "awake, bright, human, photorealistic, realistic, photograph"
+  },
+
+  "Плюшка": {
+    "prompt": "Soft pink plush bunny toy with floppy ears, button eyes, stitched smile, slightly flattened from hugs. Comforting cuddly expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "real rabbit, human, hard toy, photorealistic, realistic, photograph"
+  },
+
+  "Гуси-лебеди": {
+    "prompt": "Flock of white geese with long necks, orange beaks, spread wings, flying formation. Urgent carrying expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "ducks, human, grounded, photorealistic, realistic, photograph"
+  },
+
+  "Давид": {
+    "prompt": "Young shepherd boy with curly brown hair, sling in hand, stone in pouch, simple tunic, brave determined face. Faithful courageous expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "armor, old, giant, photorealistic, realistic, photograph"
+  },
+
+  "Голиаф": {
+    "prompt": "Giant warrior in bronze armor, massive shield and spear, towering height, intimidating fierce face. Arrogant threatening expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "small, young, no armor, photorealistic, realistic, photograph"
+  },
+
+  "Царь Саул": {
+    "prompt": "King in royal robes and crown, troubled anxious face, holding spear, aging appearance. Tormented jealous expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "peaceful, young, common clothes, photorealistic, realistic, photograph"
+  },
+
+  "Самаритянин": {
+    "prompt": "Traveler in Middle Eastern robe and sandals, carrying oil and wine jars, compassionate kind face, helping posture. Merciful caring expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "indifferent, modern clothes, empty hands, photorealistic, realistic, photograph"
+  },
+
+  "Священник": {
+    "prompt": "Religious leader in ceremonial robes, avoiding eye contact, walking past hurriedly. Indifferent busy expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "helping, looking, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Левит": {
+    "prompt": "Temple servant in white linen garments, looking away cautiously, passing by quickly. Avoidant nervous expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "stopping, helping, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Сын": {
+    "prompt": "Young man in tattered rags, barefoot, thin hungry face, kneeling repentant posture. Humble remorseful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rich clothes, proud, standing, photorealistic, realistic, photograph"
+  },
+
+  "Отец": {
+    "prompt": "Aging father in fine robes, running with open arms, tears of joy, welcoming embrace. Overjoyed forgiving expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "angry, standing still, young, photorealistic, realistic, photograph"
+  },
+
+  "Старший брат": {
+    "prompt": "Responsible older brother in good clothes, crossed arms, angry resentful face, standing apart. Jealous offended expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "happy, joining, young, photorealistic, realistic, photograph"
+  },
+
+  "Учитель": {
+    "prompt": "Gentle teacher in simple white robe, sandals, kind compassionate eyes, open hands blessing gesture. Loving wise expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "royal clothes, angry, young, photorealistic, realistic, photograph"
+  },
+
+  "Андрей": {
+    "prompt": "Fisherman disciple in rough tunic, holding small basket with five loaves and two fish, humble faithful face. Willing offering expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rich clothes, empty hands, old, photorealistic, realistic, photograph"
+  },
+
+  "Мальчик": {
+    "prompt": "Small boy in simple tunic, holding lunch basket, innocent generous face, offering food. Selfless kind expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "adult, selfish, empty hands, photorealistic, realistic, photograph"
+  },
+
+  "Даниил": {
+    "prompt": "Faithful prophet in Babylonian robes, praying posture, calm fearless face, lions resting peacefully around. Trusting peaceful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "scared, fighting, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Царь Дарий": {
+    "prompt": "Persian king in ornate royal attire, worried distressed face, sealing den with stone. Reluctant sorrowful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "happy, young, simple clothes, photorealistic, realistic, photograph"
+  },
+
+  "Завистники": {
+    "prompt": "Group of jealous officials in court robes, pointing accusing fingers, sneering faces. Malicious plotting expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "kind, supporting, young, photorealistic, realistic, photograph"
+  },
+
+  "Мария": {
+    "prompt": "Young mother in blue mantle and white veil, holding infant, tender loving gaze, humble serene face. Devoted peaceful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "old, modern clothes, sad, photorealistic, realistic, photograph"
+  },
+
+  "Иосиф": {
+    "prompt": "Carpenter in workman clothes, protective arm around Mary, gentle reassuring face, staff in hand. Faithful guardian expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "royal clothes, young, absent, photorealistic, realistic, photograph"
+  },
+
+  "Ангел": {
+    "prompt": "Heavenly messenger in shining white robes, glowing wings, radiant light, announcing gesture. Joyful glorious expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "dark, human, no wings, photorealistic, realistic, photograph"
+  },
+
+  "Пастухи": {
+    "prompt": "Shepherds in rustic cloaks and hats, holding staffs, amazed awestruck faces looking up. Wonderstruck humble expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rich clothes, indifferent, modern, photorealistic, realistic, photograph"
+  },
+
+  "Волхвы": {
+    "prompt": "Three wise men in exotic royal robes and crowns, carrying gifts of gold frankincense myrrh, reverent worshipful faces. Devoted seeking expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "poor clothes, empty hands, young, photorealistic, realistic, photograph"
+  },
+
+  "Иона": {
+    "prompt": "Prophet in sailor clothes, being swallowed by great fish, fearful repentant face, arms raised. Reluctant obedient expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "calm, dry, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Капитан": {
+    "prompt": "Ship captain in naval uniform, terrified panicked face, steering wheel, storm behind. Fearful desperate expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "calm, young, civilian clothes, photorealistic, realistic, photograph"
+  },
+
+  "Кит": {
+    "prompt": "Enormous whale with dark gray skin, open mouth showing throat, gentle eyes, ocean waves around. Mighty merciful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "small fish, human, scary, photorealistic, realistic, photograph"
+  },
+
+  "Закхей": {
+    "prompt": "Short tax collector climbing sycamore tree, rich clothes, curious eager face, looking down. Repentant seeking expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "tall, ground level, poor clothes, photorealistic, realistic, photograph"
+  },
+
+  "Строители": {
+    "prompt": "Group of workers building tower, confused different languages gesturing, frustrated angry faces, scattered tools. Disunited chaotic expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "understanding, united, modern clothes, photorealistic, realistic, photograph"
+  },
+
+  "Десять прокажённых": {
+    "prompt": "Ten suffering men in rags, bandaged bodies, reaching out hopefully, grateful joyful faces after healing. Thankful restored expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "healthy alone, ungrateful, rich clothes, photorealistic, realistic, photograph"
+  },
+
+  "Руфь": {
+    "prompt": "Loyal young woman in modest dress, gleaning grain in field, devoted steadfast face, following Naomi. Faithful loving expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "selfish, leaving, rich clothes, photorealistic, realistic, photograph"
+  },
+
+  "Ноеминь": {
+    "prompt": "Widowed elderly woman in mourning clothes, bitter sad face, leaning on Ruth. Grieving hopeful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "happy, young, rich clothes, photorealistic, realistic, photograph"
+  },
+
+  "Вооз": {
+    "prompt": "Wealthy landowner in fine robes, kind generous face, watching Ruth work, protective stance. Noble righteous expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "poor clothes, cruel, young, photorealistic, realistic, photograph"
+  },
+
+  "Эсфирь": {
+    "prompt": "Beautiful queen in royal Persian gown and crown, brave trembling face, approaching throne. Courageous sacrificial expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "cowardly, plain clothes, commoner, photorealistic, realistic, photograph"
+  },
+
+  "Мардохей": {
+    "prompt": "Jewish elder in sackcloth and ashes, mourning distressed face, urging Esther. Desperate faithful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "celebrating, rich clothes, young, photorealistic, realistic, photograph"
+  },
+
+  "Аман": {
+    "prompt": "Villain in lavish robes, arrogant proud face, plotting revenge, sneering expression. Hateful scheming expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "humble, kind, poor clothes, photorealistic, realistic, photograph"
+  },
+
+  "Иов": {
+    "prompt": "Suffering man sitting in ashes, covered in sores, broken but faithful face, looking to heaven. Enduring trusting expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "healthy, complaining, rich clothes, photorealistic, realistic, photograph"
+  },
+
+  "Друзья": {
+    "prompt": "Three men in ancient robes, arguing accusatory faces, pointing at Job. Judgmental wrong expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "comforting, silent, young, photorealistic, realistic, photograph"
+  },
+
+  "Павел": {
+    "prompt": "Apostle in chains, singing joyfully in prison, radiant hopeful face, light shining. Triumphant faithful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "silent, despairing, free, photorealistic, realistic, photograph"
+  },
+
+  "Сила": {
+    "prompt": "Companion apostle in chains beside Paul, singing with joy, encouraging face. United faithful expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "silent, alone, free, photorealistic, realistic, photograph"
+  },
+
+  "Темничщик": {
+    "prompt": "Jailer in Roman uniform, fallen to knees in awe, baptized face, trembling reverence. Converted believing expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "cruel, standing, uniform only, photorealistic, realistic, photograph"
+  },
+
+  "Марфа": {
+    "prompt": "Busy woman in kitchen apron, distracted worried face, serving food, looking at Jesus. Anxious distracted expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "sitting, listening, idle, photorealistic, realistic, photograph"
+  },
+
+  "Муравей Труженик": {
+    "prompt": "Hardworking ant with segmented black body, six legs, antennae, carrying crumb larger than itself. Diligent determined expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "lazy, human, different insect, photorealistic, realistic, photograph"
+  },
+
+  "Муравей Солдат": {
+    "prompt": "Soldier ant with larger mandibles, darker armor-like exoskeleton, guarding posture. Alert protective expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "worker ant, human, different insect, photorealistic, realistic, photograph"
+  },
+
+  "Королева": {
+    "prompt": "Ant queen with enlarged abdomen, wings folded, regal posture, attended by workers. Majestic maternal expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "worker, human, different insect, photorealistic, realistic, photograph"
+  },
+
+  "Клетка-мастер Основа": {
+    "prompt": "Anthropomorphic cell character with nucleus center, membrane boundary, organelles visible inside, building structure. Creative foundational expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "realistic cell, human, dead cell, photorealistic, realistic, photograph"
+  },
+
+  "Тромбоцит Пластинка": {
+    "prompt": "Tiny platelet character with irregular shape, sticky surface, rushing to patch hole. Urgent repairing expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "large cell, human, inactive, photorealistic, realistic, photograph"
+  },
+
+  "Строй": {
+    "prompt": "Bone-building cell character with hammer and chisel tools, mineral deposits, constructing matrix. Strong building expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "destroying, human, different cell, photorealistic, realistic, photograph"
+  },
+
+  "Кром": {
+    "prompt": "Bone-edge cell character shaping boundaries, precise cutting tools, defining structure. Accurate finishing expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "building center, human, different cell, photorealistic, realistic, photograph"
+  },
+
+  "Ресничка Зорька": {
+    "prompt": "Eyelash character with delicate curved hairs, blinking motion, protecting eye below. Gentle guarding expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "eyebrow, human, stiff lash, photorealistic, realistic, photograph"
+  },
+
+  "Хрусталик": {
+    "prompt": "Transparent lens character with clear refractive surface, focusing light beams, adjustable shape. Precise optical expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "opaque, human, broken lens, photorealistic, realistic, photograph"
+  },
+
+  "Сетчатка": {
+    "prompt": "Retina character with layered neural tissue, photoreceptor cells, capturing image projection. Receptive recording expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "lens, human, damaged tissue, photorealistic, realistic, photograph"
+  },
+
+  "Палочка": {
+    "prompt": "Rod cell character with elongated shape, sensitive to dim light, numerous in peripheral vision. Night-vision detecting expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "cone cell, human, color blind, photorealistic, realistic, photograph"
+  },
+
+  "Колбочка": {
+    "prompt": "Cone cell character with tapered shape, sensitive to bright color light, concentrated in center. Color-detecting vivid expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "rod cell, human, monochrome, photorealistic, realistic, photograph"
+  },
+
+  "Речка Лимфа": {
+    "prompt": "Clear lymphatic fluid character flowing through vessels, carrying waste particles, gentle current motion. Cleansing transporting expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "blood, human, stagnant, photorealistic, realistic, photograph"
+  },
+
+  "Лимфоцит Санитар": {
+    "prompt": "White blood cell character with round nucleus, patrolling vessels, identifying invaders. Vigilant cleaning expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "red cell, human, sleeping, photorealistic, realistic, photograph"
+  },
+
+  "Клетка-уборщик": {
+    "prompt": "Phagocyte character with engulfing membrane, digesting debris, active cleaning motion. Thorough sanitizing expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "builder cell, human, passive, photorealistic, realistic, photograph"
+  },
+
+  "Эритроцит Крас": {
+    "prompt": "Red blood cell character with biconcave disc shape, carrying oxygen molecules, flowing through vessel. Vital delivering expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "white cell, human, stationary, photorealistic, realistic, photograph"
+  },
+
+  "Сердце Тук": {
+    "prompt": "Beating heart character with muscular walls, valves opening closing, pumping rhythmically. Steady life-giving expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "stopped, human, weak, photorealistic, realistic, photograph"
+  },
+
+  "Клапан Створка": {
+    "prompt": "Heart valve character with flap structure, opening allowing flow, closing preventing backflow. Precise regulating expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "broken, human, leaking, photorealistic, realistic, photograph"
+  },
+
+  "Нейрон Вжик": {
+    "prompt": "Nerve cell character with dendrites and axon, electrical impulse traveling, rapid signaling motion. Fast communicating expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "slow, human, disconnected, photorealistic, realistic, photograph"
+  },
+
+  "Спинной мозг Кабель": {
+    "prompt": "Spinal cord character with bundled nerve fibers, protected by vertebrae, transmitting signals up and down. Central coordinating expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "brain, human, severed, photorealistic, realistic, photograph"
+  },
+
+  "Мозг-диспетчер": {
+    "prompt": "Brain character with folded cortex surface, processing information centers, controlling body functions. Intelligent commanding expression. Same character shown three times side by side: front view, three-quarter view, profile view, same face and body in all three, full body, plain white background.",
+    "negative": "spinal cord, human, inactive, photorealistic, realistic, photograph"
+  }
+}

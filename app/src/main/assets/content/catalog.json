@@ -1,0 +1,3167 @@
+[
+  {
+    "id": 1,
+    "title": "Конфетный пир",
+    "moral": "Чисти зубы дважды в день, чтобы микробы не устраивали вечеринок!",
+    "color": "#FF6B6B",
+    "free": true,
+    "tags": [
+      "personal",
+      "teeth",
+      "health"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Коржик",
+      "Компот",
+      "Карамелька"
+    ],
+    "private": true,
+    "cover": "s05_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_01.mp3"
+  },
+  {
+    "id": 2,
+    "title": "Честная гонка",
+    "moral": "Честная победа — настоящая победа!",
+    "color": "#4ECDC4",
+    "free": true,
+    "tags": [
+      "personal",
+      "truth",
+      "friends"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Соник",
+      "Эггман"
+    ],
+    "private": true,
+    "cover": "s06_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_02.mp3"
+  },
+  {
+    "id": 3,
+    "title": "Кран-уборщик",
+    "moral": "Любое дело становится весёлым, когда превращается в игру!",
+    "color": "#FFD93D",
+    "free": true,
+    "tags": [
+      "personal",
+      "tidy",
+      "games"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Маршалл"
+    ],
+    "private": true,
+    "cover": "s07_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_03.mp3"
+  },
+  {
+    "id": 4,
+    "title": "Трудное слово",
+    "moral": "Правда трудная только сначала, а потом становится лёгкой!",
+    "color": "#6C5CE7",
+    "free": true,
+    "tags": [
+      "personal",
+      "truth",
+      "courage"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Бамблби",
+      "Оптимус"
+    ],
+    "private": true,
+    "cover": "s08_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_04.mp3"
+  },
+  {
+    "id": 5,
+    "title": "Супергеройская брокколи",
+    "moral": "Овощи — это топливо для супергероев!",
+    "color": "#FF8A5C",
+    "free": true,
+    "tags": [
+      "personal",
+      "food",
+      "health"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Человек-паук"
+    ],
+    "private": true,
+    "cover": "s09_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_05.mp3"
+  },
+  {
+    "id": 6,
+    "title": "Теневой театр",
+    "moral": "Темнота — это театр, а не страшилка!",
+    "color": "#A29BFE",
+    "free": true,
+    "tags": [
+      "personal",
+      "fear",
+      "sleep"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Минифиг"
+    ],
+    "private": true,
+    "cover": "s10_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_06.mp3"
+  },
+  {
+    "id": 7,
+    "title": "Банановая история",
+    "moral": "Делиться — веселее, чем тянуть!",
+    "color": "#FD79A8",
+    "free": true,
+    "tags": [
+      "personal",
+      "friends",
+      "sharing"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Миньоны"
+    ],
+    "private": false,
+    "cover": "s11_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_07.mp3"
+  },
+  {
+    "id": 8,
+    "title": "Волшебные слова",
+    "moral": "«Спасибо» и «пожалуйста» творят чудеса!",
+    "color": "#00B894",
+    "free": true,
+    "tags": [
+      "personal",
+      "polite",
+      "friends"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Молния Маккуин",
+      "Мэтр"
+    ],
+    "private": true,
+    "cover": "s8_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_08.mp3"
+  },
+  {
+    "id": 9,
+    "title": "Ещё раз",
+    "moral": "Слово воина — «ещё раз»!",
+    "color": "#FDCB6E",
+    "free": true,
+    "tags": [
+      "personal",
+      "patience",
+      "courage"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "По",
+      "Шифу"
+    ],
+    "private": true,
+    "cover": "s13n_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_09.mp3"
+  },
+  {
+    "id": 10,
+    "title": "Гонка дружбы",
+    "moral": "Настоящая гонка — это когда все друзья!",
+    "color": "#E17055",
+    "free": true,
+    "tags": [
+      "personal",
+      "friends",
+      "kindness"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Акула"
+    ],
+    "private": false,
+    "cover": "s10w_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_10.mp3"
+  },
+  {
+    "id": 11,
+    "title": "Вечерний рассказ",
+    "moral": "Доброта и дружба делают каждый день особенным!",
+    "color": "#74B9FF",
+    "free": true,
+    "tags": [
+      "personal",
+      "family",
+      "sleep"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Мишка"
+    ],
+    "private": false,
+    "cover": "s11n_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_11.mp3"
+  },
+  {
+    "id": 12,
+    "title": "Ночничок Огонёк",
+    "moral": "Темнота — это одеяло для глаз!",
+    "color": "#55EFC4",
+    "free": true,
+    "tags": [
+      "personal",
+      "fear",
+      "sleep"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Огонёк"
+    ],
+    "private": false,
+    "cover": "s12_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_12.mp3"
+  },
+  {
+    "id": 13,
+    "title": "Сова Бука",
+    "moral": "Ночь — время, когда мир видит сладкие сны!",
+    "color": "#FAB1A0",
+    "free": true,
+    "tags": [
+      "funny",
+      "sleep",
+      "fantasy"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Бука"
+    ],
+    "private": false,
+    "cover": "s13w_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_13.mp3"
+  },
+  {
+    "id": 14,
+    "title": "Поезд сонных подушек",
+    "moral": "Сны — это путешествия, которые выбирают тебя сами!",
+    "color": "#81ECEC",
+    "free": true,
+    "tags": [
+      "funny",
+      "sleep",
+      "fantasy"
+    ],
+    "minutes": 10,
+    "chars": [
+      "Даллий",
+      "Топтыга",
+      "Соня-Сонька"
+    ],
+    "private": false,
+    "cover": "s14_f1.jpg",
+    "isNew": false,
+    "type": "big",
+    "audio": "audio/story_14.mp3"
+  },
+  {
+    "id": 15,
+    "title": "Фея Искра",
+    "moral": "Шатающийся зуб — не беда, а рост!",
+    "color": "#F8A5C2",
+    "free": true,
+    "tags": [
+      "funny",
+      "health",
+      "teeth"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Искра"
+    ],
+    "private": false,
+    "cover": "s15_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_15.mp3"
+  },
+  {
+    "id": 16,
+    "title": "Парад щёток",
+    "moral": "Чистить зубы весело, когда это парад!",
+    "color": "#DFE6E9",
+    "free": true,
+    "tags": [
+      "funny",
+      "health",
+      "teeth"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Клякса"
+    ],
+    "private": false,
+    "cover": "s16_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_16.mp3"
+  },
+  {
+    "id": 17,
+    "title": "Крокодил Кропа",
+    "moral": "Бояться — нормально. Бояться вместе — легче!",
+    "color": "#FF7675",
+    "free": true,
+    "tags": [
+      "funny",
+      "fear",
+      "health"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даллий",
+      "Кропа"
+    ],
+    "private": false,
+    "cover": "s17_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_17.mp3"
+  },
+  {
+    "id": 18,
+    "title": "Рыцарь Чистой Улыбки",
+    "moral": "Чистые зубы — крепость, которую не взять ни одному жучку!",
+    "color": "#74B9FF",
+    "free": true,
+    "tags": [
+      "funny",
+      "health",
+      "teeth"
+    ],
+    "minutes": 7,
+    "chars": [
+      "Даллий",
+      "Искра",
+      "Клякса"
+    ],
+    "private": false,
+    "cover": "s18_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_18.mp3"
+  },
+  {
+    "id": 19,
+    "title": "Космическое топливо",
+    "moral": "Овощи — это топливо для больших дел!",
+    "color": "#55EFC4",
+    "free": true,
+    "tags": [
+      "funny",
+      "food",
+      "health"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Бабушка Оля"
+    ],
+    "private": false,
+    "cover": "s19_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_19.mp3"
+  },
+  {
+    "id": 20,
+    "title": "Богатырская каша",
+    "moral": "Завтрак — это сила для больших дел!",
+    "color": "#FDCB6E",
+    "free": true,
+    "tags": [
+      "funny",
+      "food",
+      "health"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Бабушка Оля"
+    ],
+    "private": false,
+    "cover": "s20_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_20.mp3"
+  },
+  {
+    "id": 21,
+    "title": "Разговорчивый огород",
+    "moral": "Овощи — живые и добрые, они любят заботу!",
+    "color": "#00B894",
+    "free": true,
+    "tags": [
+      "friends",
+      "food",
+      "nature"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s21_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_21.mp3"
+  },
+  {
+    "id": 22,
+    "title": "Море с сокровищами",
+    "moral": "Суп — это море силы. Сокровища находят те, кто пробует!",
+    "color": "#74B9FF",
+    "free": true,
+    "tags": [
+      "friends",
+      "food",
+      "imagination"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s22_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_22.mp3"
+  },
+  {
+    "id": 23,
+    "title": "Спасение игрушек",
+    "moral": "Уборка — не скука, а спасательная миссия!",
+    "color": "#FF8A5C",
+    "free": true,
+    "tags": [
+      "friends",
+      "tidy",
+      "games"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s23_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_23.mp3"
+  },
+  {
+    "id": 24,
+    "title": "Теремок порядка",
+    "moral": "У каждой вещи есть свой дом — и у тебя тоже!",
+    "color": "#6C5CE7",
+    "free": true,
+    "tags": [
+      "friends",
+      "tidy",
+      "family"
+    ],
+    "minutes": 7,
+    "chars": [
+      "Даллий",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s24_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_24.mp3"
+  },
+  {
+    "id": 25,
+    "title": "Одинокий носок",
+    "moral": "Каждая вещь ждёт свою пару!",
+    "color": "#A29BFE",
+    "free": true,
+    "tags": [
+      "friends",
+      "tidy",
+      "family"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Пушок",
+      "Топоток"
+    ],
+    "private": false,
+    "cover": "s25_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_25.mp3"
+  },
+  {
+    "id": 26,
+    "title": "Робот-помощник",
+    "moral": "Помощник помогает, а хозяин — решает!",
+    "color": "#FDCB6E",
+    "free": true,
+    "tags": [
+      "friends",
+      "tidy",
+      "family"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Штука"
+    ],
+    "private": false,
+    "cover": "s26_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_26.mp3"
+  },
+  {
+    "id": 27,
+    "title": "Котёнок Шуршик",
+    "moral": "У страха глаза велики, а внутри — часто маленький котёнок!",
+    "color": "#FF7675",
+    "free": true,
+    "tags": [
+      "friends",
+      "fear",
+      "family"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Шуршик"
+    ],
+    "private": false,
+    "cover": "s27_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_27.mp3"
+  },
+  {
+    "id": 28,
+    "title": "Небесный барабанщик",
+    "moral": "Гром — это барабан неба. Страх уходит, когда понимаешь!",
+    "color": "#81ECEC",
+    "free": true,
+    "tags": [
+      "friends",
+      "fear",
+      "nature"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s28_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_28.mp3"
+  },
+  {
+    "id": 29,
+    "title": "Друг зубов",
+    "moral": "Страх уходит, когда знаешь, что будет!",
+    "color": "#55EFC4",
+    "free": true,
+    "tags": [
+      "friends",
+      "health",
+      "fear"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даллий",
+      "Тётя Вера"
+    ],
+    "private": false,
+    "cover": "s29_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_29.mp3"
+  },
+  {
+    "id": 30,
+    "title": "Тень-друг",
+    "moral": "Тень — это ты сам, нарисованный светом!",
+    "color": "#FAB1A0",
+    "free": true,
+    "tags": [
+      "friends",
+      "fear",
+      "nature"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s30_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_30.mp3"
+  },
+  {
+    "id": 31,
+    "title": "Сломанный робот",
+    "moral": "Правда делает легче, а признание — самое смелое дело!",
+    "color": "#FF6B6B",
+    "free": true,
+    "tags": [
+      "family",
+      "truth",
+      "friends"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Тёма",
+      "Штука"
+    ],
+    "private": false,
+    "cover": "s31_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_31.mp3"
+  },
+  {
+    "id": 32,
+    "title": "Лужа правды",
+    "moral": "Правду не спрячешь — как лужу на полу!",
+    "color": "#4ECDC4",
+    "free": true,
+    "tags": [
+      "family",
+      "truth"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s32_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_32.mp3"
+  },
+  {
+    "id": 33,
+    "title": "Лишняя конфета",
+    "moral": "Честность — приправа к любой радости!",
+    "color": "#FFD93D",
+    "free": true,
+    "tags": [
+      "family",
+      "truth",
+      "friends"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Тёма"
+    ],
+    "private": false,
+    "cover": "s33_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_33.mp3"
+  },
+  {
+    "id": 34,
+    "title": "Самокат дружбы",
+    "moral": "Дружба важнее самоката!",
+    "color": "#6C5CE7",
+    "free": true,
+    "tags": [
+      "family",
+      "friends",
+      "sharing"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Тёма"
+    ],
+    "private": false,
+    "cover": "s34_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_34.mp3"
+  },
+  {
+    "id": 35,
+    "title": "Лавочка-смеялочка",
+    "moral": "Примирение начинается со слова, а слово — с улыбки!",
+    "color": "#FF8A5C",
+    "free": true,
+    "tags": [
+      "family",
+      "friends"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Соня"
+    ],
+    "private": false,
+    "cover": "s35_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_35.mp3"
+  },
+  {
+    "id": 36,
+    "title": "Новый друг",
+    "moral": "Дружба начинается с простого «привет»!",
+    "color": "#A29BFE",
+    "free": true,
+    "tags": [
+      "family",
+      "friends",
+      "kindness"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Миша"
+    ],
+    "private": false,
+    "cover": "s36_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_36.mp3"
+  },
+  {
+    "id": 37,
+    "title": "Волшебное спасибо",
+    "moral": "«Спасибо» — это маленькое чудо, которое делает день лучше!",
+    "color": "#00B894",
+    "free": true,
+    "tags": [
+      "family",
+      "polite"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s37_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_37.mp3"
+  },
+  {
+    "id": 38,
+    "title": "Вежливый робот",
+    "moral": "Вежливые слова — маленькие ключики к большим сердцам!",
+    "color": "#FD79A8",
+    "free": true,
+    "tags": [
+      "family",
+      "polite"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Штука"
+    ],
+    "private": false,
+    "cover": "s38_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_38.mp3"
+  },
+  {
+    "id": 39,
+    "title": "Мостик пожалуйста",
+    "moral": "«Пожалуйста» строит мосты, а «дай» строит стены!",
+    "color": "#FDCB6E",
+    "free": true,
+    "tags": [
+      "family",
+      "polite",
+      "friends"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Соня"
+    ],
+    "private": false,
+    "cover": "s39_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_39.mp3"
+  },
+  {
+    "id": 40,
+    "title": "Золотая рыбка",
+    "moral": "Жадность забирает всё, а благодарность — умножает!",
+    "color": "#E17055",
+    "free": true,
+    "tags": [
+      "family",
+      "truth"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s40_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_40.mp3"
+  },
+  {
+    "id": 41,
+    "title": "Терпеливый подсолнух",
+    "moral": "Кто умеет ждать — у того расцветает самое красивое!",
+    "color": "#74B9FF",
+    "free": true,
+    "tags": [
+      "animals",
+      "patience",
+      "nature"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s41_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_41.mp3"
+  },
+  {
+    "id": 42,
+    "title": "Секрет торта",
+    "moral": "Терпение — это главный ингредиент счастья!",
+    "color": "#55EFC4",
+    "free": true,
+    "tags": [
+      "animals",
+      "patience",
+      "family"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s42_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_42.mp3"
+  },
+  {
+    "id": 43,
+    "title": "Гонка с бабушкой",
+    "moral": "Быстрый — не только ноги. Быстрый — это ещё и голова!",
+    "color": "#FAB1A0",
+    "free": true,
+    "tags": [
+      "animals",
+      "patience",
+      "family"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Бабушка Оля"
+    ],
+    "private": false,
+    "cover": "s43_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_43.mp3"
+  },
+  {
+    "id": 44,
+    "title": "Кролик и черепаха",
+    "moral": "Медленный, но упорный — быстрее быстрого, но ленивого!",
+    "color": "#81ECEC",
+    "free": true,
+    "tags": [
+      "animals",
+      "patience",
+      "friends"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даллий",
+      "Стёпка",
+      "Тиха"
+    ],
+    "private": false,
+    "cover": "s44_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_44.mp3"
+  },
+  {
+    "id": 45,
+    "title": "Лунный дедушка",
+    "moral": "Кто помогает другим уснуть — сам спит сладче всех!",
+    "color": "#F8A5C2",
+    "free": true,
+    "tags": [
+      "animals",
+      "sleep",
+      "fantasy"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Бука"
+    ],
+    "private": false,
+    "cover": "s45_f1.jpg",
+    "isNew": false,
+    "type": "big",
+    "audio": "audio/story_45.mp3"
+  },
+  {
+    "id": 46,
+    "title": "Клад из сарая",
+    "moral": "Настоящий клад — не золото, а воспоминания и друзья!",
+    "color": "#DFE6E9",
+    "free": true,
+    "tags": [
+      "animals",
+      "family",
+      "friends"
+    ],
+    "minutes": 7,
+    "chars": [
+      "Даллий",
+      "Тёма",
+      "Соня"
+    ],
+    "private": false,
+    "cover": "s46_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_46.mp3"
+  },
+  {
+    "id": 47,
+    "title": "Даллий и зелёный трансформер",
+    "moral": "Настоящая сила — это когда ты сильный для других.",
+    "color": "#6AB04C",
+    "free": true,
+    "tags": [
+      "friends",
+      "kindness",
+      "courage",
+      "robots"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даллий",
+      "Гром",
+      "Бамблби",
+      "Дед Саша"
+    ],
+    "private": true,
+    "cover": "s47_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_47.mp3"
+  },
+  {
+    "id": 48,
+    "title": "Робот по шажку",
+    "moral": "Большие дела делаются по шажку!",
+    "color": "#FF6B6B",
+    "free": true,
+    "tags": [
+      "animals",
+      "patience",
+      "family"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Штука"
+    ],
+    "private": false,
+    "cover": "s48_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_48.mp3"
+  },
+  {
+    "id": 49,
+    "title": "Дед Дуб",
+    "moral": "Деревья — живые, они дышат, кормят и дают дом!",
+    "color": "#4ECDC4",
+    "free": true,
+    "tags": [
+      "animals",
+      "nature",
+      "family"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s49_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_49.mp3"
+  },
+  {
+    "id": 50,
+    "title": "Загадки бабушки Лили",
+    "moral": "Даже далеко — можно быть рядом!",
+    "color": "#FFD93D",
+    "free": true,
+    "tags": [
+      "animals",
+      "family",
+      "world"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s50_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_50.mp3"
+  },
+  {
+    "id": 51,
+    "title": "Город под бревном",
+    "moral": "Под каждым бревном — целый город!",
+    "color": "#6C5CE7",
+    "free": true,
+    "tags": [
+      "animals",
+      "nature"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Пыхтя"
+    ],
+    "private": false,
+    "cover": "s51_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_51.mp3"
+  },
+  {
+    "id": 52,
+    "title": "Квк устроена машина",
+    "moral": "Для друзей всегда найдётся место, если строить дом вместе!",
+    "color": "#FF8A5C",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Мышка",
+      "Лягушка",
+      "Заяц",
+      "Лиса",
+      "Волк",
+      "Медведь"
+    ],
+    "private": false,
+    "cover": "s52_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_52.mp3"
+  },
+  {
+    "id": 53,
+    "title": "Минифиг Плюх и липкая пушка",
+    "moral": "Плеваться — не суперсила. Настоящая сила — в том, что ты делаешь руками, а не языком!",
+    "color": "#00CED1",
+    "free": true,
+    "tags": [
+      "polite"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даллий",
+      "Топа",
+      "Минифиг Плюх",
+      "Минифиг Болт",
+      "Пиксель",
+      "Дед Саша"
+    ],
+    "private": true,
+    "cover": "s53_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_53.mp3"
+  },
+  {
+    "id": 54,
+    "title": "Минифиг Бум и кулаки-молоты",
+    "moral": "Настоящая сила — не в кулаках. Настоящая сила — в голове и в добром сердце!",
+    "color": "#DC143C",
+    "free": true,
+    "tags": [
+      "courage"
+    ],
+    "minutes": 7,
+    "chars": [
+      "Даллий",
+      "Топа",
+      "Минифиг Бум",
+      "Штука",
+      "Крошка",
+      "Собака Барс"
+    ],
+    "private": true,
+    "cover": "s54_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_54.mp3"
+  },
+  {
+    "id": 55,
+    "title": "Минифиг Злюка и слёзы маленьких",
+    "moral": "Обижать других — значит делать больно и себе. А доброта — это настоящая суперсила!",
+    "color": "#2F4F4F",
+    "free": true,
+    "tags": [
+      "kindness"
+    ],
+    "minutes": 7,
+    "chars": [
+      "Даллий",
+      "Топа",
+      "Минифиг Злюка",
+      "Крошка",
+      "Пиксель"
+    ],
+    "private": true,
+    "cover": "s55_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_55.mp3"
+  },
+  {
+    "id": 62,
+    "title": "Теремок (сказка)",
+    "moral": "Для друзей всегда найдётся место, если строить дом вместе!",
+    "color": "#A29BFE",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Мышка",
+      "Лягушка",
+      "Заяц",
+      "Лиса",
+      "Волк",
+      "Медведь"
+    ],
+    "private": false,
+    "cover": "s62_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_62.mp3"
+  },
+  {
+    "id": 63,
+    "title": "Колобок",
+    "moral": "Свобода — это хорошо, но безопасность и семья — важнее!",
+    "color": "#FD79A8",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Колобок",
+      "Заяц",
+      "Волк",
+      "Медведь",
+      "Лиса",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s63_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_63.mp3"
+  },
+  {
+    "id": 64,
+    "title": "Маша и медведь",
+    "moral": "В трудной ситуации не плачь, а думай!",
+    "color": "#00B894",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Маша",
+      "Медведь",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s64_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_64.mp3"
+  },
+  {
+    "id": 65,
+    "title": "Три медведя",
+    "moral": "Ошибаться не страшно. Страшно — прятать ошибку!",
+    "color": "#FDCB6E",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Михаил Потапыч",
+      "Настасья Петровна",
+      "Мишутка"
+    ],
+    "private": false,
+    "cover": "s65_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_65.mp3"
+  },
+  {
+    "id": 66,
+    "title": "Гуси-лебеди",
+    "moral": "Слушайся старших — значит беречь себя!",
+    "color": "#E17055",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Маша",
+      "Иванушка",
+      "Печка",
+      "Яблоня",
+      "Речка",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s66_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_66.mp3"
+  },
+  {
+    "id": 67,
+    "title": "Заюшкина избушка",
+    "moral": "Справедливость и дружба побеждают всегда!",
+    "color": "#74B9FF",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Заяц",
+      "Лиса",
+      "Собаки",
+      "Медведь",
+      "Петух",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s67_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_67.mp3"
+  },
+  {
+    "id": 69,
+    "title": "Лиса и журавль",
+    "moral": "Как аукнется, так и откликнется!",
+    "color": "#55EFC4",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Лиса",
+      "Журавль",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s69_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_69.mp3"
+  },
+  {
+    "id": 70,
+    "title": "Курочка Ряба",
+    "moral": "Настоящее счастье — в простых вещах, которые можно разделить с друзьями!",
+    "color": "#FAB1A0",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Дед",
+      "Баба",
+      "Курочка Ряба",
+      "Мышка",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s70_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_70.mp3"
+  },
+  {
+    "id": 71,
+    "title": "Волк и козлята",
+    "moral": "Слушайся старших, будь осторожен с незнакомцами!",
+    "color": "#81ECEC",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Коза",
+      "Козлята",
+      "Волк",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s71_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_71.mp3"
+  },
+  {
+    "id": 72,
+    "title": "Сивка-Бурка",
+    "moral": "Не суди по одёжке. Награда найдёт того, кто сдержал обещание!",
+    "color": "#F8A5C2",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Иванушка",
+      "Сивка-Бурка",
+      "Царевна",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s72_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_72.mp3"
+  },
+  {
+    "id": 73,
+    "title": "Морозко",
+    "moral": "Доброта и терпение согревают душу даже в самый лютый мороз!",
+    "color": "#DFE6E9",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Морозко",
+      "Падчерица",
+      "Мачеха",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s73_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_73.mp3"
+  },
+  {
+    "id": 74,
+    "title": "По щучьему велению",
+    "moral": "Лень делает человека слабым, а труд и ответственность — сильным!",
+    "color": "#FF6B6B",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Емеля",
+      "Щука",
+      "Царь",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s74_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_74.mp3"
+  },
+  {
+    "id": 75,
+    "title": "Царевна-лягушка",
+    "moral": "Терпение и вера в человека творят чудеса!",
+    "color": "#4ECDC4",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Иван-царевич",
+      "Василиса",
+      "Царь",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s75_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_75.mp3"
+  },
+  {
+    "id": 76,
+    "title": "Илья Муромец",
+    "moral": "Страх рассыпается, когда выходишь ему навстречу с правдой и смелостью!",
+    "color": "#FFD93D",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Илья Муромец",
+      "Соловей-разбойник",
+      "Князь Владимир",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s76_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_76.mp3"
+  },
+  {
+    "id": 77,
+    "title": "Финист-ясный сокол",
+    "moral": "За большое счастье нужно бороться!",
+    "color": "#6C5CE7",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Марьюшка",
+      "Финист",
+      "Баба-Яга",
+      "Царица",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s77_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_77.mp3"
+  },
+  {
+    "id": 78,
+    "title": "Каша из топора",
+    "moral": "Жадность делает еду пресной, а щедрость и компания — самой вкусной!",
+    "color": "#FF8A5C",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Солдат",
+      "Старуха",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s78_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_78.mp3"
+  },
+  {
+    "id": 79,
+    "title": "Два Мороза",
+    "moral": "Труд сам себя греет. Лень мёрзнет сразу!",
+    "color": "#A29BFE",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Молодой Мороз",
+      "Старый Мороз",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s79_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_79.mp3"
+  },
+  {
+    "id": 80,
+    "title": "Иван-царевич",
+    "moral": "Слушай мудрых друзей. А если упал — вставай!",
+    "color": "#00B894",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 7,
+    "chars": [
+      "Иван-царевич",
+      "Серый Волк",
+      "Жар-птица",
+      "Елена Прекрасная",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s80_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_80.mp3"
+  },
+  {
+    "id": 81,
+    "title": "Сестрица Алёнушка",
+    "moral": "Верность и любовь способны разрушить любые чары!",
+    "color": "#FD79A8",
+    "free": true,
+    "tags": [
+      "folk",
+      "fairytale"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Алёнушка",
+      "Иванушка",
+      "Ведьма",
+      "Купец",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s81_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_81.mp3"
+  },
+  {
+    "id": 82,
+    "title": "Давид и Голиаф",
+    "moral": "Смелость — это не отсутствие страха. Это когда идёшь вперёд, зная правду!",
+    "color": "#FDCB6E",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 7,
+    "chars": [
+      "Давид",
+      "Голиаф",
+      "Царь Саул",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s82_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_82.mp3"
+  },
+  {
+    "id": 83,
+    "title": "Добрый самаритянин",
+    "moral": "Не проходи мимо чужой беды. Настоящий герой — у кого доброе сердце!",
+    "color": "#E17055",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Самаритянин",
+      "Священник",
+      "Левит",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s83_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_83.mp3"
+  },
+  {
+    "id": 84,
+    "title": "Блудный сын",
+    "moral": "Никогда не поздно вернуться. И никогда не сомневайся в любви тех, кто ждёт дома!",
+    "color": "#74B9FF",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Сын",
+      "Отец",
+      "Старший брат",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s84_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_84.mp3"
+  },
+  {
+    "id": 85,
+    "title": "Насыщение народа",
+    "moral": "Не бойся делиться тем, что имеешь, даже если это мало. Доброта умеет умножаться!",
+    "color": "#55EFC4",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Учитель",
+      "Андрей",
+      "Мальчик",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s85_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_85.mp3"
+  },
+  {
+    "id": 86,
+    "title": "Даниил во рву львином",
+    "moral": "Не бойся быть честным, даже если весь мир против. Верность своим принципам — самая крепкая броня!",
+    "color": "#FAB1A0",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даниил",
+      "Царь Дарий",
+      "Завистники",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s86_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_86.mp3"
+  },
+  {
+    "id": 87,
+    "title": "Рождество Христово",
+    "moral": "Чудо может случиться в самом простом месте. Главное — иметь сердце, готовое его принять!",
+    "color": "#81ECEC",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Мария",
+      "Иосиф",
+      "Ангел",
+      "Пастухи",
+      "Волхвы",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s87_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_87.mp3"
+  },
+  {
+    "id": 88,
+    "title": "Иона и кит",
+    "moral": "От правды и долга не убежишь. Всегда есть второй шанс для тех, кто готов измениться!",
+    "color": "#F8A5C2",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Иона",
+      "Капитан",
+      "Кит",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s88_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_88.mp3"
+  },
+  {
+    "id": 89,
+    "title": "Закхей",
+    "moral": "Никогда не вешай на человека ярлык «плохой» навсегда. Каждый может измениться!",
+    "color": "#DFE6E9",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Закхей",
+      "Учитель",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s89_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_89.mp3"
+  },
+  {
+    "id": 90,
+    "title": "Вавилонская башня",
+    "moral": "Гордость ведёт к одиночеству. А смирение и желание понять другого — к единству!",
+    "color": "#FF6B6B",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Строители",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s90_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_90.mp3"
+  },
+  {
+    "id": 91,
+    "title": "Десять прокажённых",
+    "moral": "Благодарное сердце делает тебя счастливым навсегда!",
+    "color": "#4ECDC4",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Учитель",
+      "Десять прокажённых",
+      "Самаритянин",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s91_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_91.mp3"
+  },
+  {
+    "id": 92,
+    "title": "Руфь и Ноеминь",
+    "moral": "Друзья познаются в беде. Настоящая любовь — это когда ты говоришь: «Я буду с тобой»!",
+    "color": "#FFD93D",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Руфь",
+      "Ноеминь",
+      "Вооз",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s92_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_92.mp3"
+  },
+  {
+    "id": 93,
+    "title": "Эсфирь",
+    "moral": "Смелость — это не отсутствие страха, а действие вопреки ему!",
+    "color": "#6C5CE7",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Эсфирь",
+      "Мардохей",
+      "Царь",
+      "Аман",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s93_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_93.mp3"
+  },
+  {
+    "id": 94,
+    "title": "Иов",
+    "moral": "Надежда — это якорь, который держит корабль даже в самый сильный шторм!",
+    "color": "#FF8A5C",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Иов",
+      "Друзья",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s94_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_94.mp3"
+  },
+  {
+    "id": 95,
+    "title": "Павел и Сила",
+    "moral": "Обстоятельства могут связать руки, но никто не может украсть твою песню!",
+    "color": "#A29BFE",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Павел",
+      "Сила",
+      "Темничщик",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s95_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_95.mp3"
+  },
+  {
+    "id": 96,
+    "title": "Марфа и Мария",
+    "moral": "Дела важны, но нельзя дать им украсть время для любви, для тишины!",
+    "color": "#00B894",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Марфа",
+      "Мария",
+      "Иисус",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s96_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_96.mp3"
+  },
+  {
+    "id": 97,
+    "title": "Притча о сеятеле",
+    "moral": "Мы сами выбираем, какой почвой быть нашему сердцу!",
+    "color": "#FD79A8",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Учитель",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s97_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_97.mp3"
+  },
+  {
+    "id": 98,
+    "title": "Притча о талантах",
+    "moral": "Не бойся ошибиться, пробуя новое. Страшно никогда не воспользоваться даром!",
+    "color": "#FDCB6E",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Хозяин",
+      "Слуги",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s98_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_98.mp3"
+  },
+  {
+    "id": 99,
+    "title": "Притча о званых",
+    "moral": "Умей остановиться, принять приглашение к радости, к общению, к чуду!",
+    "color": "#E17055",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Хозяин",
+      "Слуга",
+      "Гости",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s99_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_99.mp3"
+  },
+  {
+    "id": 100,
+    "title": "Притча о двух сыновьях",
+    "moral": "Лучше один раз сделать доброе дело, чем сто раз пообещать и забыть!",
+    "color": "#74B9FF",
+    "free": true,
+    "tags": [
+      "bible",
+      "spiritual"
+    ],
+    "minutes": 4,
+    "chars": [
+      "Отец",
+      "Старший сын",
+      "Младший сын",
+      "Даллий"
+    ],
+    "private": false,
+    "cover": "s100_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_100.mp3"
+  },
+  {
+    "id": 101,
+    "title": "Даллий и Код Единства",
+    "moral": "Железо можно сломать, но дружбу — никогда. Вместе мы непобедимы!",
+    "color": "#FF5252",
+    "free": true,
+    "tags": [
+      "friends",
+      "courage",
+      "adv"
+    ],
+    "minutes": 7,
+    "chars": [
+      "Даллий",
+      "Тобот Дельта",
+      "Тобот Икс",
+      "Тобот Вай",
+      "Тобот Зет",
+      "Разрушитель"
+    ],
+    "private": true,
+    "cover": "s101_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_101.mp3"
+  },
+  {
+    "id": 102,
+    "title": "Даллий и Рёв Красного Крыла",
+    "moral": "Настоящая смелость — это лететь в грозу ради спасения того, кто слабее тебя.",
+    "color": "#FF5252",
+    "free": true,
+    "tags": [
+      "personal",
+      "adv",
+      "friends"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даллий",
+      "Ревадактиль (Скричер)",
+      "Голубь"
+    ],
+    "private": true,
+    "cover": "s102_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_102.mp3"
+  },
+  {
+    "id": 103,
+    "title": "Даллий и Эхо-машина",
+    "moral": "Слова возвращаются, как эхо. Говори добрые — и добро вернётся умноженным!",
+    "color": "#FF9800",
+    "free": true,
+    "tags": [
+      "personal",
+      "polite",
+      "friends"
+    ],
+    "minutes": 6,
+    "chars": [
+      "Даллий",
+      "Том",
+      "Анджела",
+      "Бен",
+      "Хэнк"
+    ],
+    "private": true,
+    "cover": "s103_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_103.mp3"
+  },
+  {
+    "id": 104,
+    "title": "Даллий и робот, который собирал эхо",
+    "moral": "Голос рождается, когда кто-то отвечает! Кто молчит от одиночества — тот не злодей, тот — помоги!",
+    "color": "#A29BFE",
+    "free": true,
+    "tags": [
+      "adventure",
+      "tech",
+      "magic",
+      "unity",
+      "music"
+    ],
+    "minutes": 5,
+    "chars": [
+      "Даллий",
+      "Фея Искра",
+      "Зелёный Трансформер",
+      "Красное Крыло",
+      "Эхо-Машина",
+      "Робот Тихо"
+    ],
+    "private": false,
+    "cover": "s104_f1.jpg",
+    "isNew": false,
+    "type": "adventure",
+    "audio": "audio/story_104.mp3"
+  },
+  {
+    "id": 201,
+    "title": "Тайна старого маяка",
+    "moral": "Самые большие сокровища скрыты не под землёй, а в наших поступках!",
+    "color": "#55EFC4",
+    "free": true,
+    "tags": [
+      "big",
+      "adventure",
+      "friends"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Тёма",
+      "Соня",
+      "Штука",
+      "Кнопка"
+    ],
+    "private": false,
+    "cover": "s201_c1_f1.jpg",
+    "isNew": false,
+    "type": "big",
+    "audio": "audio/story_201.mp3"
+  },
+  {
+    "id": 202,
+    "title": "Шепот за калиткой",
+    "moral": "Не бойся признать свой страх. Поделись им с друзьями, и он потеряет силу!",
+    "color": "#FAB1A0",
+    "free": true,
+    "tags": [
+      "big",
+      "adventure",
+      "friends"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Соня",
+      "Тёма",
+      "Штука",
+      "Кнопка",
+      "Лесной Дух"
+    ],
+    "private": false,
+    "cover": "s202_c1_f1.jpg",
+    "isNew": false,
+    "type": "big",
+    "audio": "audio/story_202.mp3"
+  },
+  {
+    "id": 203,
+    "title": "Двадцать искр доброты",
+    "moral": "Доброта — это двадцать маленьких искр, которые живут в каждом!",
+    "color": "#81ECEC",
+    "free": true,
+    "tags": [
+      "big",
+      "adventure",
+      "friends",
+      "fantasy"
+    ],
+    "minutes": 40,
+    "chars": [
+      "Даллий",
+      "Топа",
+      "Бамблби",
+      "Мурка",
+      "Соня",
+      "Квактович",
+      "Фитя",
+      "Соня-Сонька",
+      "Капля"
+    ],
+    "private": true,
+    "cover": "s203_c1_f1.jpg",
+    "isNew": false,
+    "type": "big",
+    "audio": "audio/story_203.mp3"
+  },
+  {
+    "id": 204,
+    "title": "Песня маяка",
+    "moral": "У каждого моря есть своя песня, и у каждого человека — своя. Слушай море и будь смелым!",
+    "color": "#F8A5C2",
+    "free": true,
+    "tags": [
+      "big",
+      "adventure",
+      "friends",
+      "family"
+    ],
+    "minutes": 35,
+    "chars": [
+      "Даллий",
+      "Мира",
+      "Топа",
+      "Клик",
+      "Тимофеич",
+      "Яша",
+      "Агата",
+      "Сеня",
+      "Фра"
+    ],
+    "private": false,
+    "cover": "s204_c1_f1.jpg",
+    "isNew": false,
+    "type": "big",
+    "audio": "audio/story_204.mp3"
+  },
+  {
+    "id": 205,
+    "title": "Даллий, Света и Ревдактиль: Тайна Спящего Ветра",
+    "moral": "Настоящая сила — в дружбе, внимании и умении слышать тех, кто нуждается в помощи!",
+    "color": "#87CEEB",
+    "free": true,
+    "tags": [
+      "big",
+      "adventure",
+      "friends",
+      "nature",
+      "tech"
+    ],
+    "minutes": 15,
+    "chars": [
+      "Даллий",
+      "Света",
+      "Ревдактиль",
+      "Бабушка Нина",
+      "Кузьмич"
+    ],
+    "private": true,
+    "cover": "s205_c1_f1.jpg",
+    "isNew": false,
+    "type": "big",
+    "audio": "audio/story_205.mp3"
+  },
+  {
+    "id": 206,
+    "title": "Даллий и часовщик времени",
+    "moral": "Время нельзя накопить — его можно только подарить. Не откладывай тёплые встречи и добрые слова на «потом»!",
+    "color": "#DAA520",
+    "free": true,
+    "tags": [
+      "big"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Тёма",
+      "Соня",
+      "Часовщик Матвей",
+      "Тик-Так"
+    ],
+    "private": false,
+    "cover": "",
+    "isNew": false,
+    "type": "big",
+    "audio": "audio/story_206.mp3"
+  },
+  {
+    "id": 207,
+    "title": "Даллий и библиотека забытых слов",
+    "moral": "Доброе слово живёт, только пока его говорят вслух. Не прячь «спасибо», «прости» и «люблю» — скажи их сегодня!",
+    "color": "#8E7CC3",
+    "free": true,
+    "tags": [
+      "big"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Мира",
+      "Тёма",
+      "Соня",
+      "Мама",
+      "Хранительница Аграфена",
+      "Дед Егор",
+      "Слова-птицы",
+      "Немота"
+    ],
+    "private": false,
+    "cover": "",
+    "isNew": true,
+    "type": "big",
+    "audio": "audio/story_207.mp3"
+  },
+  {
+    "id": 208,
+    "title": "Даллий и остров потерянных вещей",
+    "moral": "Потерянный — не значит ненужный. Береги вещи, чини их и возвращай хозяевам: у каждой вещи есть свой дом!",
+    "color": "#4A9B9B",
+    "free": true,
+    "tags": [
+      "big"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Топа",
+      "Мячик Прыг",
+      "Старый Зонтик",
+      "Ключик",
+      "Варежка",
+      "Солдатик",
+      "Мама",
+      "Папа"
+    ],
+    "private": false,
+    "cover": "",
+    "isNew": true,
+    "type": "big",
+    "audio": "audio/story_208.mp3"
+  },
+  {
+    "id": 209,
+    "title": "Даллий и театр забытых теней",
+    "moral": "Каждой истории нужен финал, а каждому — тот, кто дослушает. Не бросай начатое на середине и давай другим договорить!",
+    "color": "#4B3F72",
+    "free": true,
+    "tags": [
+      "big"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Мира",
+      "Тёма",
+      "Режиссёр Теней",
+      "Тень Мити",
+      "Сторож Прохор",
+      "Бабушка Ася"
+    ],
+    "private": false,
+    "cover": "",
+    "isNew": true,
+    "type": "big",
+    "audio": "audio/story_209.mp3"
+  },
+  {
+    "id": 210,
+    "title": "Даллий и хранитель звёзд",
+    "moral": "Небо держится не на одном герое, а на многих руках. Начни свою мечту — и попроси помощи, когда не справляешься один!",
+    "color": "#1B3A6B",
+    "free": true,
+    "tags": [
+      "big"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Топа",
+      "Хранитель Звёзд",
+      "Звёздочка Первинка",
+      "Мама",
+      "Папа",
+      "Тёма",
+      "Соня",
+      "Мира"
+    ],
+    "private": false,
+    "cover": "",
+    "isNew": true,
+    "type": "big",
+    "audio": "audio/story_210.mp3"
+  },
+  {
+    "id": 400,
+    "title": "Даллий и тайны тела",
+    "moral": "Твоё тело — целая Вселенная. Изучай её, ухаживай за ней и будь здоров!",
+    "color": "#5B8CBF",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 40,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s400_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_400.mp3"
+  },
+  {
+    "id": 401,
+    "title": "Даллий и волшебный сад волос и мастерская ногтей",
+    "moral": "Волосы и ногти — твоя природная красота и защита. Ухаживай за ними, и они будут здоровыми и крепкими!",
+    "color": "#F4A460",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s401_c1_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_401.mp3"
+  },
+  {
+    "id": 402,
+    "title": "Даллий и волшебная страна снов",
+    "moral": "Сон — это волшебная страна, которая каждый день дарит тебе новые силы. Ложись рано, спи в темноте и тишине — и твои сны будут добрыми!",
+    "color": "#6A5ACD",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s402_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_402.mp3"
+  },
+  {
+    "id": 403,
+    "title": "Даллий и волшебный огонёк чувств",
+    "moral": "Все эмоции — часть тебя. Умей их чувствовать, называть и управлять ими. И тогда ты сможешь понимать и других людей!",
+    "color": "#FF6B6B",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s403_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_403.mp3"
+  },
+  {
+    "id": 404,
+    "title": "Даллий и белоснежная крепость зубов",
+    "moral": "Зубы — твоя крепость. Чисти их дважды в день, не злоупотребляй сладким и не бойся стоматолога — он твой друг и помощник!",
+    "color": "#F5F5DC",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s404_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_404.mp3"
+  },
+  {
+    "id": 405,
+    "title": "Даллий и волшебная кухня пищеварения",
+    "moral": "Пищеварение — это долгая и сложная работа. Ешь полезную еду, тщательно жуй, не переедай и пей воду — и твоя «кухня» будет работать как часы!",
+    "color": "#F4A460",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 30,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s405_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_405.mp3"
+  },
+  {
+    "id": 406,
+    "title": "Даллий и дыхание-голос",
+    "moral": "Голос — это музыкальный инструмент, а дыхание — его воздух. Дыши носом, не кричи, не кури и пой с удовольствием — тогда твой голос всегда будет звучать красиво!",
+    "color": "#87CEEB",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s406_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_406.mp3"
+  },
+  {
+    "id": 407,
+    "title": "Даллий и дорога роста",
+    "moral": "Рост — это долгий и удивительный путь. Ешь полезную еду, много спи, двигайся и держи спину прямо — и ты вырастешь здоровым и сильным!",
+    "color": "#90EE90",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s407_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_407.mp3"
+  },
+  {
+    "id": 408,
+    "title": "Даллий и невидимая армия иммунитета",
+    "moral": "Внутри тебя живёт невидимая армия, которая защищает тебя каждый день. Помогай ей: питайся правильно, спи достаточно, мой руки и не бойся прививок — и ты будешь здоров!",
+    "color": "#FF4500",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 30,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s408_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_408.mp3"
+  },
+  {
+    "id": 409,
+    "title": "Даллий и муравьиное царство",
+    "moral": "Муравьи — маленькие труженики, которые живут большой дружной семьёй. Ухаживай за ними с любовью и уважением!",
+    "color": "#8B4513",
+    "free": false,
+    "tags": [
+      "inner",
+      "nature",
+      "animals"
+    ],
+    "minutes": 30,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся",
+      "Муравей Труженик",
+      "Муравей Солдат",
+      "Королева"
+    ],
+    "private": false,
+    "cover": "s409_c1_f1.jpg",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_409.mp3"
+  },
+  {
+    "id": 410,
+    "title": "Даллий становится Человеком-пауком",
+    "moral": "Настоящая суперсила — не в паутине и не в маске. Настоящая суперсила — это доброе сердце и смелость помочь!",
+    "color": "#FF5252",
+    "free": false,
+    "tags": [
+      "personal",
+      "courage",
+      "friends",
+      "fantasy"
+    ],
+    "minutes": 15,
+    "chars": [
+      "Даллий",
+      "Топа",
+      "Паучок",
+      "Мама",
+      "Бабушка Оля",
+      "Тёма",
+      "Шуршик"
+    ],
+    "private": true,
+    "cover": "s410_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_410.mp3"
+  },
+  {
+    "id": 411,
+    "title": "Дневник страшного Змея Горыныча. Мальчик, который всё портит",
+    "moral": "Талант найдёт своё дело. Не обязательно быть страшным, чтобы тебя любили, — достаточно быть добрым и полезным!",
+    "color": "#FF6B35",
+    "free": true,
+    "tags": [
+      "twist"
+    ],
+    "minutes": 20,
+    "chars": [
+      "Змей Горыныч",
+      "Гроза",
+      "Дрёма",
+      "Плюшка",
+      "Даллий",
+      "Царевна",
+      "Гуси-лебеди",
+      "Заяц",
+      "Лиса",
+      "Мишутка",
+      "Журавль",
+      "Царь"
+    ],
+    "private": false,
+    "cover": "",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_411.mp3"
+  },
+  {
+    "id": 412,
+    "title": "Даллий и костная фабрика",
+    "moral": "Внутри тебя круглосуточно работает фабрика, которая строит кровь и кости. Помогай ей: ешь творог и рыбу, гуляй на солнце, двигайся и спи — и она построит тебя крепким!",
+    "color": "#B03A2E",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся",
+      "Клетка-мастер Основа",
+      "Тромбоцит Пластинка",
+      "Строй",
+      "Кром"
+    ],
+    "private": false,
+    "cover": "",
+    "isNew": false,
+    "type": "normal",
+    "audio": "audio/story_412.mp3"
+  },
+  {
+    "id": 413,
+    "title": "Даллий и волшебные реснички",
+    "moral": "Глаза — твой самый честный фотоаппарат: реснички охраняют, слёзы моют, хрусталик наводит резкость, сетчатка рисует, а мозг понимает. Помогай им: моргай, смотри вдаль, гуляй при дневном свете и делай зарядку для глаз!",
+    "color": "#2E9B8F",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся",
+      "Ресничка Зорька",
+      "Хрусталик",
+      "Сетчатка",
+      "Палочка",
+      "Колбочка"
+    ],
+    "private": false,
+    "cover": "",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_413.mp3"
+  },
+  {
+    "id": 414,
+    "title": "Даллий и река лимфы",
+    "moral": "Внутри тебя течёт тихая река-уборщица. У неё нет сердца-насоса — её двигают твои мышцы и дыхание. Двигайся, пей воду, а при ушибе помоги холодом и покоем — и река уберёт всё сама!",
+    "color": "#7D6B91",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся",
+      "Речка Лимфа",
+      "Лимфоцит Санитар",
+      "Клетка-уборщик"
+    ],
+    "private": false,
+    "cover": "s414_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_414.mp3"
+  },
+  {
+    "id": 415,
+    "title": "Даллий и кровяные дорожки",
+    "moral": "Внутри тебя есть насос, который не отдыхает ни минуты, и дороги, по которым едет жизнь. Двигайся, пей воду и высыпайся — и твоё сердце станет сильным, а дорожки чистыми!",
+    "color": "#E74C3C",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся",
+      "Эритроцит Крас",
+      "Сердце Тук",
+      "Клапан Створка"
+    ],
+    "private": false,
+    "cover": "s415_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_415.mp3"
+  },
+  {
+    "id": 416,
+    "title": "Даллий и нервный телеграф",
+    "moral": "Твои нервы — живые провода. Они несут сигналы быстрее, чем ты успеваешь подумать, и защищают тебя раньше тебя. Береги их: спи, пей воду, надевай шлем — и тренируй то, что хочешь уметь!",
+    "color": "#F1C40F",
+    "free": true,
+    "tags": [
+      "inner"
+    ],
+    "minutes": 25,
+    "chars": [
+      "Даллий",
+      "Папа",
+      "Мама",
+      "Бабушка Оля",
+      "Бабушка Люся",
+      "Нейрон Вжик",
+      "Спинной мозг Кабель",
+      "Мозг-диспетчер"
+    ],
+    "private": false,
+    "cover": "s416_c1_f1.jpg",
+    "isNew": true,
+    "type": "normal",
+    "audio": "audio/story_416.mp3"
+  },
+  {
+    "id": 501,
+    "title": "Почему небо голубое?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#74B9FF",
+    "free": false,
+    "tags": [
+      "edu",
+      "nature",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Мама"
+    ],
+    "private": false,
+    "cover": "s501_c1_f1.jpg",
+    "isNew": false,
+    "type": "edu",
+    "audio": "audio/story_501.mp3"
+  },
+  {
+    "id": 502,
+    "title": "Откуда берётся дождь?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#74B9FF",
+    "free": false,
+    "tags": [
+      "edu",
+      "nature",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Мама"
+    ],
+    "private": false,
+    "cover": "s502_c1_f1.jpg",
+    "isNew": false,
+    "type": "edu",
+    "audio": "audio/story_502.mp3"
+  },
+  {
+    "id": 503,
+    "title": "Почему вулкан плюётся?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#FF7675",
+    "free": false,
+    "tags": [
+      "edu",
+      "nature",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Папа"
+    ],
+    "private": false,
+    "cover": "s503_c1_f1.jpg",
+    "isNew": false,
+    "type": "edu",
+    "audio": "audio/story_503.mp3"
+  },
+  {
+    "id": 504,
+    "title": "Почему лёд не тонет?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#81ECEC",
+    "free": false,
+    "tags": [
+      "edu",
+      "nature",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Бабушка Оля"
+    ],
+    "private": false,
+    "cover": "s504_c1_f1.jpg",
+    "isNew": false,
+    "type": "edu",
+    "audio": "audio/story_504.mp3"
+  },
+  {
+    "id": 505,
+    "title": "Зачем пчёлы танцуют?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#FDCB6E",
+    "free": false,
+    "tags": [
+      "edu",
+      "animals",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Бабушка Люся"
+    ],
+    "private": false,
+    "cover": "s505_c1_f1.jpg",
+    "isNew": false,
+    "type": "edu",
+    "audio": "audio/story_505.mp3"
+  },
+  {
+    "id": 506,
+    "title": "Почему хамелеон меняет цвет?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#00B894",
+    "free": false,
+    "tags": [
+      "edu",
+      "animals",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Папа"
+    ],
+    "private": false,
+    "cover": "s506_c1_f1.jpg",
+    "isNew": false,
+    "type": "edu",
+    "audio": "audio/story_506.mp3"
+  },
+  {
+    "id": 507,
+    "title": "Кто живёт на дне океана?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#0984E3",
+    "free": false,
+    "tags": [
+      "edu",
+      "animals",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Мама"
+    ],
+    "private": false,
+    "cover": "s507_c1_f1.jpg",
+    "isNew": true,
+    "type": "edu",
+    "audio": "audio/story_507.mp3"
+  },
+  {
+    "id": 508,
+    "title": "Зачем мы спим?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#6C5BCF",
+    "free": false,
+    "tags": [
+      "edu",
+      "inner",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Мама"
+    ],
+    "private": false,
+    "cover": "s508_c1_f1.jpg",
+    "isNew": true,
+    "type": "edu",
+    "audio": "audio/story_508.mp3"
+  },
+  {
+    "id": 509,
+    "title": "Куда девается еда?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#F4A460",
+    "free": false,
+    "tags": [
+      "edu",
+      "inner",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Мама"
+    ],
+    "private": false,
+    "cover": "s509_c1_f1.jpg",
+    "isNew": false,
+    "type": "edu",
+    "audio": "audio/story_509.mp3"
+  },
+  {
+    "id": 510,
+    "title": "Почему корабль не тонет?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#00CEC9",
+    "free": false,
+    "tags": [
+      "edu",
+      "tech",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Папа"
+    ],
+    "private": false,
+    "cover": "s510_c1_f1.jpg",
+    "isNew": true,
+    "type": "edu",
+    "audio": "audio/story_510.mp3"
+  },
+  {
+    "id": 511,
+    "title": "Как летит ракета?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#E17055",
+    "free": false,
+    "tags": [
+      "edu",
+      "tech",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Папа"
+    ],
+    "private": false,
+    "cover": "s511_c1_f1.jpg",
+    "isNew": true,
+    "type": "edu",
+    "audio": "audio/story_511.mp3"
+  },
+  {
+    "id": 512,
+    "title": "Как работает интернет?",
+    "moral": "Кто спрашивает «почему?» — тот открывает секреты мира!",
+    "color": "#A29BFE",
+    "free": false,
+    "tags": [
+      "edu",
+      "tech",
+      "adventure"
+    ],
+    "minutes": 8,
+    "chars": [
+      "Даллий",
+      "Пиксель",
+      "Мама"
+    ],
+    "private": false,
+    "cover": "s512_c1_f1.jpg",
+    "isNew": true,
+    "type": "edu",
+    "audio": "audio/story_512.mp3"
+  }
+]
