@@ -104,11 +104,7 @@ fun HomeScreen(
         androidx.compose.foundation.ScrollState(0)
     }
     Column(Modifier.fillMaxSize().verticalScroll(homeScrollState).background(MaterialTheme.colorScheme.background)) {
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.SpaceBetween
-        ) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
             Text("🌙 DallyBook", fontSize = 22.sp, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.primary)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                 SparksBadge(prefs)
@@ -133,21 +129,14 @@ fun HomeScreen(
             LazyVerticalGridWrapper(columns, categories, catalog, fav, actions, ctx)
         }
         Spacer(Modifier.height(20.dp))
-        Button(
-            onClick = { actions.onCustom(); Toast.makeText(ctx, "Скоро: история про вашего ребёнка ✨", Toast.LENGTH_SHORT).show() },
-            modifier = Modifier.fillMaxWidth().padding(16.dp),
-            colors = ButtonDefaults.buttonColors(Color(0xFFFF7043))
-        ) {
+        Button(onClick = { actions.onCustom(); Toast.makeText(ctx, "Скоро: история про вашего ребёнка ✨", Toast.LENGTH_SHORT).show() }, modifier = Modifier.fillMaxWidth().padding(16.dp), colors = ButtonDefaults.buttonColors(Color(0xFFFF7043))) {
             Text("🎁 История про вашего ребёнка", fontWeight = FontWeight.Bold, color = Color.White)
         }
     }
 }
 
 @Composable
-fun LazyVerticalGridWrapper(
-    columns: Int, categories: List<Pair<String, List<StoryMeta>>>,
-    catalog: List<StoryMeta>, fav: Set<Int>, actions: StoryActions, ctx: Context
-) {
+fun LazyVerticalGridWrapper(columns: Int, categories: List<Pair<String, List<StoryMeta>>>, catalog: List<StoryMeta>, fav: Set<Int>, actions: StoryActions, ctx: Context) {
     val gridItems = mutableListOf<Triple<String, String, List<StoryMeta>>>()
     val innerStories = catalog.filter { s -> s.tags.any { it.trim() == "inner" } }
     if (innerStories.isNotEmpty()) gridItems.add(Triple("inner", "🌌 Даллий и тайны тела", innerStories))
@@ -286,6 +275,7 @@ fun ReaderScreen(
     val isPlaying by player.playing.collectAsState()
     val duration by player.duration.collectAsState()
     val position by player.currentPosition.collectAsState()
+    val loadState by player.loadState.collectAsState()
     var showCampfire by remember { mutableStateOf(false) }
     var showCinemaMode by remember { mutableStateOf(false) }
     val allImgs = unifiedFrames.map { it.img }.filter { it.isNotBlank() }
@@ -343,8 +333,29 @@ fun ReaderScreen(
             }
             if (story.audio.isNotBlank()) {
                 Column(Modifier.padding(top = 8.dp)) {
+                    // Индикатор загрузки
+                    when (val state = loadState) {
+                        is AudioLoadState.Loading -> {
+                            val progress = state.progress
+                            Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
+                                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                    Text("⬇️ Загрузка аудио...", fontSize = 12.sp, color = Color.Gray)
+                                    Text("${(progress * 100).toInt()}%", fontSize = 12.sp, color = Color.Gray, fontWeight = FontWeight.Bold)
+                                }
+                                LinearProgressIndicator(
+                                    progress = progress,
+                                    modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
+                                    color = parseColorSafe(story.color)
+                                )
+                            }
+                        }
+                        is AudioLoadState.Error -> {
+                            Text("❌ ${state.message}", fontSize = 12.sp, color = Color.Red, modifier = Modifier.padding(horizontal = 16.dp))
+                        }
+                        else -> {}
+                    }
                     if (duration > 0) {
-                        Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Row(modifier = Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                             Text(text = formatTime(position), fontSize = 12.sp, color = Color.Gray, modifier = Modifier.width(44.dp), textAlign = TextAlign.Center)
                             Slider(
                                 value = sliderPosition.coerceIn(0f, duration.toFloat()),

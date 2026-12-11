@@ -79,9 +79,7 @@ class MainViewModel : ViewModel() {
             val raw = context.assets.open("content/catalog.json").bufferedReader().use { it.readText() }
             val cleaned = cleanJson(Json.parseToJsonElement(raw))
             _catalog.value = json.decodeFromString(cleaned.toString())
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
+        } catch (e: Exception) { e.printStackTrace() }
     }
 
     private fun cleanJson(el: JsonElement): JsonElement = when (el) {
@@ -108,32 +106,25 @@ class MainViewModel : ViewModel() {
             )
             storyCache[id] = fullStory
             fullStory
-        } catch (e: Exception) {
-            e.printStackTrace()
-            null
-        }
+        } catch (e: Exception) { e.printStackTrace(); null }
     }
 
     fun toggleFav(id: Int) {
         _fav.value = if (id in _fav.value) _fav.value - id else _fav.value + id
         prefs?.edit()?.putStringSet("fav", _fav.value.map { it.toString() }.toSet())?.apply()
     }
-
     fun markRead(id: Int) {
         _read.value = _read.value + id
         prefs?.edit()?.putStringSet("read", _read.value.map { it.toString() }.toSet())?.apply()
     }
-
     fun toggleDark() {
         _dark.value = !_dark.value
         prefs?.edit()?.putBoolean("dark", _dark.value)?.apply()
     }
-
     fun unlock(productId: String) {
         _unlocked.value = _unlocked.value + productId
         prefs?.edit()?.putStringSet("unlocked", _unlocked.value)?.apply()
     }
-
     fun saveStoryState(storyId: Int, position: Long, frameIndex: Int) {
         prefs?.edit()?.apply {
             putLong("story_pos_$storyId", position)
@@ -141,19 +132,16 @@ class MainViewModel : ViewModel() {
             apply()
         }
     }
-
     fun loadStoryState(storyId: Int): Pair<Long, Int> {
         val pos = prefs?.getLong("story_pos_$storyId", 0L) ?: 0L
         val frame = prefs?.getInt("story_frame_$storyId", 0) ?: 0
         return Pair(pos, frame)
     }
-
     fun saveYandexToken(token: String) {
         _yandexToken.value = token
         _yandexLoggedIn.value = true
         prefs?.edit()?.putString("yandex_token", token)?.apply()
     }
-
     fun loadYandexProfile(token: String) {
         kotlinx.coroutines.CoroutineScope(Dispatchers.IO).launch {
             try {
@@ -176,21 +164,16 @@ class MainViewModel : ViewModel() {
                         putString("yandex_email", email)
                     }?.apply()
                 }
-            } catch (e: Exception) {
-                e.printStackTrace()
-            }
+            } catch (e: Exception) { e.printStackTrace() }
         }
     }
-
     fun logoutYandex() {
         _yandexToken.value = null
         _yandexLoggedIn.value = false
         _yandexUserName.value = null
         _yandexUserEmail.value = null
         prefs?.edit()?.apply {
-            remove("yandex_token")
-            remove("yandex_name")
-            remove("yandex_email")
+            remove("yandex_token"); remove("yandex_name"); remove("yandex_email")
         }?.apply()
     }
 }
@@ -209,13 +192,11 @@ class MainActivity : ComponentActivity() {
             when (result) {
                 is YandexAuthResult.Success -> {
                     val token = result.token.value
-                    android.util.Log.d("YandexAuth", "Token: $token")
                     appViewModel.saveYandexToken(token)
                     appViewModel.loadYandexProfile(token)
                     android.widget.Toast.makeText(this, "Вход выполнен", android.widget.Toast.LENGTH_SHORT).show()
                 }
                 is YandexAuthResult.Failure -> {
-                    android.util.Log.e("YandexAuth", "Error: ${result.exception.message}")
                     android.widget.Toast.makeText(this, "Ошибка: ${result.exception.message}", android.widget.Toast.LENGTH_LONG).show()
                 }
                 YandexAuthResult.Cancelled -> {
@@ -230,19 +211,12 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
-
-    private fun startYandexLogin() {
-        yandexLauncher.launch(YandexAuthLoginOptions())
-    }
+    private fun startYandexLogin() { yandexLauncher.launch(YandexAuthLoginOptions()) }
 }
 
-// ================= МИНИ-ПЛЕЕР =================
 @Composable
 fun MiniPlayerBar(
-    player: StoryPlayer,
-    storyTitle: String?,
-    storyAudioPath: String?,
-    coverColor: String?,
+    player: StoryPlayer, storyTitle: String?, storyAudioPath: String?, coverColor: String?,
     onOpenPlayer: () -> Unit
 ) {
     val isPlaying by player.playing.collectAsState()
@@ -251,25 +225,19 @@ fun MiniPlayerBar(
     val interactionSource = remember { MutableInteractionSource() }
     val isDragged by interactionSource.collectIsDraggedAsState()
     var wasPlayingBeforeDrag by remember { mutableStateOf(false) }
-
     LaunchedEffect(isDragged) {
         if (isDragged) {
             wasPlayingBeforeDrag = isPlaying
             player.pause()
         } else if (wasPlayingBeforeDrag) {
-            if (storyAudioPath != null) {
-                player.play(storyAudioPath)
-            }
+            if (storyAudioPath != null) player.playFromCloud(storyAudioPath)
             wasPlayingBeforeDrag = false
         }
     }
-
     if (storyTitle == null && position <= 0 && duration <= 0) return
-
     Surface(
         modifier = Modifier.fillMaxWidth().height(110.dp).clickable { onOpenPlayer() },
-        color = MaterialTheme.colorScheme.surface,
-        shadowElevation = 8.dp
+        color = MaterialTheme.colorScheme.surface, shadowElevation = 8.dp
     ) {
         Column(modifier = Modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 10.dp)) {
             Row(modifier = Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically) {
@@ -278,8 +246,7 @@ fun MiniPlayerBar(
                 Text(text = storyTitle ?: "Воспроизведение...", fontSize = 15.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
                 Spacer(Modifier.width(10.dp))
                 Surface(shape = RoundedCornerShape(50), color = coverColor?.let { parseColorSafe(it) } ?: MaterialTheme.colorScheme.primary, modifier = Modifier.size(48.dp).clickable {
-                    if (isPlaying) player.pause()
-                    else if (storyAudioPath != null) player.play(storyAudioPath)
+                    if (isPlaying) player.pause() else if (storyAudioPath != null) player.playFromCloud(storyAudioPath)
                 }) {
                     Box(contentAlignment = Alignment.Center, modifier = Modifier.fillMaxSize()) {
                         Text(if (isPlaying) "⏸" else "▶", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.Bold)
@@ -318,7 +285,6 @@ fun AppScreen(vm: MainViewModel, context: android.content.Context, onYandexLogin
     var miniPlayerTitle by remember { mutableStateOf<String?>(null) }
     var miniPlayerColor by remember { mutableStateOf<String?>(null) }
     var miniPlayerAudioPath by remember { mutableStateOf<String?>(null) }
-
     val actions = StoryActions(
         onOpen = { meta ->
             if (vm.loadStory(context, meta.id) != null) {
@@ -345,7 +311,6 @@ fun AppScreen(vm: MainViewModel, context: android.content.Context, onYandexLogin
         },
         onAbout = { showAbout = true }
     )
-
     if (currentStoryId != null) {
         val story = vm.loadStory(context, currentStoryId!!)
         if (story != null) {
@@ -354,7 +319,6 @@ fun AppScreen(vm: MainViewModel, context: android.content.Context, onYandexLogin
             return
         }
     }
-
     Column(Modifier.fillMaxSize()) {
         Column(Modifier.weight(1f)) {
             if (currentShelf != null) {
